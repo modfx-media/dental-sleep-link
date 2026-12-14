@@ -43,6 +43,10 @@ await build({
         pluginBuild.onResolve({ filter: /^@\// }, (args) => ({
           path: resolveAlias(args.path),
         }));
+        pluginBuild.onResolve({ filter: /^next\/(cache|headers|navigation)$/ }, (args) => ({
+          path: args.path + ".js",
+          external: true,
+        }));
         pluginBuild.onResolve({ filter: /[\\/]payload[\\/]dist[\\/]/ }, (args) => ({
           path: args.path,
           external: true,
