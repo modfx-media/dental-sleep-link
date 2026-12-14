@@ -45,7 +45,8 @@ function allImagePaths(): string[] {
     else if (v && typeof v === "object") Object.values(v).forEach(walk);
   };
   for (const s of Object.values(contentSchema.scopes)) {
-    s.texts.filter((t) => t.kind === "image").forEach((t) => set.add(t.value));
+    // Remote images (Unsplash) stay as the designed fallback; editors can upload a replacement.
+    s.texts.filter((t) => t.kind === "image" && t.value.startsWith("/")).forEach((t) => set.add(t.value));
     walk(s.data);
   }
   POSTS.forEach((p) => set.add(p.image));
@@ -158,7 +159,7 @@ async function verify(payload: Payload) {
       const sc = scopes[name];
       for (const t of scope.texts) {
         const got = sc.text?.[t.key];
-        if (t.kind === "image") { if (got && mediaUrl.test(got)) ok++; else { bad++; console.log("IMAGE NOT IN BLOB", g.slug, name, t.key); } }
+        if (t.kind === "image") { if (!t.value.startsWith("/") ? !got : got && mediaUrl.test(got)) ok++; else { bad++; console.log("IMAGE NOT IN BLOB", g.slug, name, t.key); } }
         else check(g.slug + "." + name + "." + t.key, got, t.value);
       }
       for (const [n, def] of Object.entries(scope.data)) check(g.slug + "." + name + ".data." + n, mergeContent(def, sc.data?.[n]), def);
