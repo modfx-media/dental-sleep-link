@@ -20,6 +20,11 @@ import * as SEO from "../lib/seo";
 if (!process.env.PAYLOAD_SECRET) process.env.PAYLOAD_SECRET = crypto.randomBytes(32).toString("hex");
 const APPLY = process.argv.includes("--apply");
 const VERIFY = process.argv.includes("--verify");
+// --publish is only for an isolated test database (visual QA). It refuses to run against Neon.
+const PUBLISH = process.argv.includes("--publish");
+if (PUBLISH && /neon\.tech/.test(process.env.DATABASE_URL || "")) {
+  throw new Error("--publish is not allowed against the Neon database; publish in /admin after review");
+}
 
 const SITE_KEYS = ["SITE_NAME", "SITE_DESCRIPTION", "CONTACT", "BOOKING_URL", "CTA", "SPENCER_STUDY_CLUB", "TIMELINE", "SUPPORT", "OWNERSHIP", "LINKEDIN_COMPANY_URL", "FOUNDER"] as const;
 
@@ -57,9 +62,39 @@ function humanAlt(p: string): string {
   return path.basename(p).replace(/\.[a-z]+$/i, "").replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
 }
 
+/**
+ * Payload sends WebP through sharp (it treats WebP as a possibly animated type), which re-encodes it at
+ * lower quality. Put the original bytes back so CMS images are pixel-identical to /public/images.
+ */
+async function restoreOriginal(doc: { filename?: string | null; url?: string | null }, filePath: string) {
+  if (!doc.filename) return false;
+  const original = fs.readFileSync(filePath);
+  const token = process.env.BLOB_READ_WRITE_TOKEN;
+  if (token && doc.url && /^https:\/\//.test(doc.url)) {
+    const current = Buffer.from(await (await fetch(doc.url, { cache: "no-store" })).arrayBuffer());
+    if (current.equals(original)) return false;
+    const { put } = await import("@vercel/blob");
+    await put(doc.filename, original, { access: "public", token, addRandomSuffix: false, allowOverwrite: true, contentType: "image/webp" });
+    return true;
+  }
+  const local = path.resolve("media", doc.filename);
+  if (fs.existsSync(local) && !fs.readFileSync(local).equals(original)) {
+    fs.writeFileSync(local, original);
+    return true;
+  }
+  return false;
+}
+
 async function ensureMedia(payload: Payload, src: string): Promise<number | string> {
   const found = await payload.find({ collection: "media", where: { sourcePath: { equals: src } }, limit: 1, depth: 0, overrideAccess: true });
-  if (found.docs[0]) return found.docs[0].id;
+  if (found.docs[0]) {
+    const doc = found.docs[0] as { id: number | string; filename?: string | null; url?: string | null; mimeType?: string | null };
+    if (doc.mimeType === "image/webp" && (await restoreOriginal(doc, path.resolve("public" + src)))) {
+      await payload.update({ collection: "media", id: doc.id, data: { filesize: fs.statSync(path.resolve("public" + src)).size } as never, overrideAccess: true });
+      console.log("restored original bytes: " + src);
+    }
+    return doc.id;
+  }
   const filePath = path.resolve("public" + src);
   if (!fs.existsSync(filePath)) throw new Error("missing image file " + filePath);
   const doc = await payload.create({
@@ -68,6 +103,7 @@ async function ensureMedia(payload: Payload, src: string): Promise<number | stri
     filePath,
     overrideAccess: true,
   });
+  if ((doc as { mimeType?: string }).mimeType === "image/webp") await restoreOriginal(doc as never, filePath);
   return doc.id;
 }
 
@@ -133,7 +169,7 @@ function postData(p: (typeof POSTS)[number], media: Map<string, number | string>
         case "quote": return { blockType: "quote", text: b.text, cite: b.cite ?? null };
       }
     }),
-    _status: "draft" as const,
+    _status: (PUBLISH ? "published" : "draft") as "published" | "draft",
   };
 }
 
@@ -200,23 +236,24 @@ async function main() {
     const data: Record<string, unknown> = {};
     for (const [name] of scopesFor(g.key)) data[name] = scopeData(name, media);
     data.seo = { ...pageMeta(g.path === "/" ? "" : g.path), noindex: false, excludeFromSitemap: false };
-    await payload.updateGlobal({ slug: g.slug as never, data: data as never, draft: true, overrideAccess: true });
-    console.log("draft saved: " + g.slug);
+    if (PUBLISH) data._status = "published";
+    await payload.updateGlobal({ slug: g.slug as never, data: data as never, draft: !PUBLISH, overrideAccess: true });
+    console.log((PUBLISH ? "published: " : "draft saved: ") + g.slug);
   }
   for (const g of LAYOUT_GLOBALS) {
-    await payload.updateGlobal({ slug: g.slug as never, data: { [g.key]: scopeData(g.key, media) } as never, draft: true, overrideAccess: true });
-    console.log("draft saved: " + g.slug);
+    await payload.updateGlobal({ slug: g.slug as never, data: { [g.key]: scopeData(g.key, media), ...(PUBLISH ? { _status: "published" } : {}) } as never, draft: !PUBLISH, overrideAccess: true });
+    console.log((PUBLISH ? "published: " : "draft saved: ") + g.slug);
   }
   const site: Record<string, unknown> = {};
   for (const k of SITE_KEYS) site[camel(k)] = toPayload((SEO as Record<string, unknown>)[k], media);
-  await payload.updateGlobal({ slug: "site-settings" as never, data: site as never, draft: true, overrideAccess: true });
+  await payload.updateGlobal({ slug: "site-settings" as never, data: (PUBLISH ? { ...site, _status: "published" } : site) as never, draft: !PUBLISH, overrideAccess: true });
   console.log("draft saved: site-settings");
 
   for (const p of POSTS) {
     const existing = await payload.find({ collection: "posts", where: { slug: { equals: p.slug } }, draft: true, limit: 1, depth: 0, overrideAccess: true });
     const data = postData(p, media);
-    if (existing.docs[0]) await payload.update({ collection: "posts", id: existing.docs[0].id, data: data as never, draft: true, overrideAccess: true });
-    else await payload.create({ collection: "posts", data: data as never, draft: true, overrideAccess: true });
+    if (existing.docs[0]) await payload.update({ collection: "posts", id: existing.docs[0].id, data: data as never, draft: !PUBLISH, overrideAccess: true });
+    else await payload.create({ collection: "posts", data: data as never, draft: !PUBLISH, overrideAccess: true });
     console.log("post draft: " + p.slug);
   }
   process.exit(0);

@@ -1,5 +1,5 @@
 import type { Block, CollectionConfig, Field } from "payload";
-import { publishedOrLoggedIn, isLoggedIn } from "./access";
+import { publishedOrLoggedIn, isLoggedIn, isAdmin } from "./access";
 import { emptyToNull } from "../lib/cms/path";
 import { previewFromPath } from "../lib/cms/preview";
 import { revalidateAll } from "../lib/cms/revalidate";
@@ -31,7 +31,8 @@ export const Posts: CollectionConfig = {
     read: publishedOrLoggedIn,
     create: isLoggedIn,
     update: isLoggedIn,
-    delete: isLoggedIn,
+    // Editors can unpublish a post but only admins can delete one.
+    delete: isAdmin,
   },
   hooks: { afterChange: [revalidateAll] },
   fields: [

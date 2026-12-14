@@ -40,7 +40,8 @@ export default buildConfig({
   typescript: { outputFile: path.resolve(dirname, "payload-types.ts") },
   db: vercelPostgresAdapter({
     pool: { connectionString: process.env.DATABASE_URL || "" },
-    forceUseVercelPostgres: true,
+    // Neon needs the Vercel Postgres (WebSocket) driver; a plain local Postgres uses pg.
+    forceUseVercelPostgres: /neon\.tech|vercel-storage|neon\.build/.test(process.env.DATABASE_URL || ""),
     push: !disablePush,
   }),
   sharp,

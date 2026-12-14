@@ -18,6 +18,8 @@ const nextConfig: NextConfig = {
     ];
   },
   images: {
+    // Only for local visual QA on the sandbox box, whose DNS resolves public hosts to private IPs. Never set on Vercel.
+    ...(process.env.NEXT_IMAGE_ALLOW_LOCAL_IP === "1" ? { dangerouslyAllowLocalIP: true } : {}),
     remotePatterns: [
       { protocol: "https", hostname: "images.unsplash.com" },
       { protocol: "https", hostname: "*.public.blob.vercel-storage.com", pathname: "/**" },

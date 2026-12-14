@@ -1,5 +1,5 @@
 import type { Field, GlobalConfig, Tab } from "payload";
-import { FieldBuilder } from "../lib/cms/fields";
+import { FieldBuilder, fieldDescription } from "../lib/cms/fields";
 import { LAYOUT_GLOBALS, PAGE_GLOBALS, scopesFor } from "../lib/cms/schema";
 import { isLoggedIn, adminField } from "../collections/access";
 import { previewFromPath } from "../lib/cms/preview";
@@ -23,7 +23,7 @@ const seoTab = (path: string, extra: Field[] = []): Tab => ({
     { name: "excludeFromSitemap", type: "checkbox", defaultValue: false, access: { update: adminField } },
     ...extra,
   ],
-  admin: { description: "Public URL: " + path },
+  admin: { description: "Search and social settings. Public URL: " + path },
 });
 
 function contentTabs(globalKey: string, builder: FieldBuilder): Tab[] {
@@ -72,11 +72,21 @@ export const SITE_KEYS = [
   "TIMELINE", "SUPPORT", "OWNERSHIP", "LINKEDIN_COMPANY_URL", "FOUNDER",
 ] as const;
 
+const SITE_LABELS: Record<string, string> = {
+  SITE_NAME: "Site name", SITE_DESCRIPTION: "Site description", CONTACT: "Contact details", BOOKING_URL: "Booking link",
+  CTA: "Call-to-action text", SPENCER_STUDY_CLUB: "Spencer Study Club", TIMELINE: "Implementation timeline",
+  SUPPORT: "Support wording", OWNERSHIP: "Ownership statement", LINKEDIN_COMPANY_URL: "LinkedIn company URL", FOUNDER: "Founder",
+};
+const siteLabel = (k: string) => SITE_LABELS[k];
 const siteBuilder = new FieldBuilder("s");
 export const SiteSettings: GlobalConfig = {
   ...common,
   slug: "site-settings",
   label: "Site Settings",
-  admin: { group: "Site", preview: () => previewFromPath("/") },
-  fields: SITE_KEYS.map((k) => siteBuilder.field(camel(k), (SEO as Record<string, unknown>)[k])).filter((x): x is Field => Boolean(x)),
+  admin: { group: "Site", preview: () => previewFromPath("/"), description: "Contact details, booking link and wording shared by every page." },
+  fields: SITE_KEYS.map((k) => {
+    const fld = siteBuilder.field(camel(k), (SEO as Record<string, unknown>)[k], siteLabel(k));
+    const description = fieldDescription(k);
+    return fld && description && fld.type !== "group" ? ({ ...fld, admin: { ...(("admin" in fld && fld.admin) || {}), description } } as Field) : fld;
+  }).filter((x): x is Field => Boolean(x)),
 };

@@ -3,7 +3,42 @@ import { IMAGE_PATH, camel, type ScopeSchema } from "./schema";
 
 const LONG = 90;
 
+/** Friendly admin labels for known content keys (labels only; field names are unchanged). */
+const LABELS: Record<string, string> = {
+  SITE_NAME: "Site name", SITE_DESCRIPTION: "Site description", CONTACT: "Contact details", BOOKING_URL: "Booking link",
+  CTA: "Call-to-action text", SPENCER_STUDY_CLUB: "Spencer Study Club", TIMELINE: "Implementation timeline",
+  SUPPORT: "Support wording", OWNERSHIP: "Ownership statement", LINKEDIN_COMPANY_URL: "LinkedIn company URL", FOUNDER: "Founder",
+  phone: "Phone (dialing format, e.g. +17575550100)", phoneDisplay: "Phone (as shown on the site)", email: "Email",
+  alternateEmail: "Alternate email", headline: "Headline", action: "Call-to-action sentence", button: "Button text",
+  linkedin: "LinkedIn profile URL", displayName: "Display name", role: "Role", href: "Link URL", url: "Link URL",
+  link: "Link URL", image: "Image", imageAlt: "Image description (alt text)", alt: "Image description (alt text)",
+  q: "Question", a: "Answer", question: "Question", answer: "Answer", sub: "Subtitle", desc: "Description",
+  body: "Body text", title: "Title", label: "Label", value: "Value", tag: "Tag", eyebrow: "Small heading above title",
+  number: "Number", bullets: "Bullet points", items: "Items", metric: "Highlighted figure", stats: "Figures",
+  summary: "Summary", training: "Hands-on training", credentialing: "Credentialing", implementation: "Implementation",
+  ongoing: "Ongoing support", onsite: "On-site support", line: "One-line summary", term: "Term and renewal note",
+  name: "Name",
+};
+const DESCRIPTIONS: Record<string, string> = {
+  BOOKING_URL: "Where every \"Book a call\" button goes (Calendly link).",
+  CTA: "Wording of the call-to-action band and buttons used across the site.",
+  CONTACT: "Phone and email shown in the header, footer and Contact page.",
+  LINKEDIN_COMPANY_URL: "Company LinkedIn page linked from the header and footer.",
+  href: "Page path like /about-us, or a full https:// address.",
+};
+const TAGS: Record<string, string> = {
+  h1: "Main heading", h2: "Heading", h3: "Subheading", h4: "Subheading", p: "Paragraph", span: "Text", li: "List item",
+  a: "Link text", Link: "Link text", button: "Button text", strong: "Bold text", em: "Emphasis", div: "Text",
+  label: "Form label", dt: "Term", dd: "Description", figcaption: "Caption", blockquote: "Quote",
+  alt: "Image description (alt text)", "aria-label": "Accessible label", title: "Tooltip", placeholder: "Placeholder",
+};
+
+export function fieldDescription(name: string): string | undefined {
+  return DESCRIPTIONS[name];
+}
+
 function humanize(name: string): string {
+  if (LABELS[name]) return LABELS[name];
   const spaced = name.replace(/_/g, " ").replace(/([a-z])([A-Z])/g, "$1 $2").toLowerCase();
   return spaced.charAt(0).toUpperCase() + spaced.slice(1);
 }
@@ -37,10 +72,11 @@ export class FieldBuilder {
 
   field(name: string, def: unknown, label?: string, siblings?: unknown[]): Field | null {
     const fieldLabel = label ?? humanize(name);
+    const description = fieldDescription(name);
     if (typeof def === "string") {
       if (IMAGE_PATH.test(def)) return { name, label: fieldLabel, type: "upload", relationTo: "media" };
       const long = siblings ? isLong(def, siblings) : isLong(def);
-      return { name, label: fieldLabel, type: long ? "textarea" : "text" } as Field;
+      return { name, label: fieldLabel, type: long ? "textarea" : "text", ...(description ? { admin: { description } } : {}) } as Field;
     }
     if (typeof def === "number") return { name, label: fieldLabel, type: "number" };
     if (typeof def === "boolean") return { name, label: fieldLabel, type: "checkbox" };
@@ -90,7 +126,9 @@ export class FieldBuilder {
   scopeFields(scope: ScopeSchema): Field[] {
     const out: Field[] = [];
     for (const slot of scope.texts) {
-      const label = (slot.kind === "image" ? "Image" : slot.kind === "link" ? "Link" : slot.tag ? "<" + slot.tag + ">" : "Text") + ": " + snippet(slot.value);
+      const tag = slot.tag.replace(/^motion\./, "");
+      const kindLabel = slot.kind === "image" ? "Image" : slot.kind === "link" ? "Link URL" : TAGS[tag] ?? "Text";
+      const label = kindLabel + ": " + snippet(slot.value);
       if (slot.kind === "image") {
         out.push({ name: slot.key, label, type: "upload", relationTo: "media" });
       } else {
@@ -103,7 +141,7 @@ export class FieldBuilder {
       }
     }
     for (const [name, def] of Object.entries(scope.data)) {
-      const fld = this.field(camel(name), def, humanize(name));
+      const fld = this.field(camel(name), def, LABELS[name] ?? humanize(name));
       if (fld) out.push(fld);
     }
     return out;

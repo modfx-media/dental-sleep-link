@@ -45,3 +45,6 @@ next-env.d.ts
 dental-sleep-link-credentials.txt
 *-credentials.txt
 scripts/.cms-run-*
+
+# Payload local uploads (dev without Blob)
+/media
