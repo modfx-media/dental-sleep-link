@@ -139,7 +139,7 @@ function postData(p: (typeof POSTS)[number], media: Map<string, number | string>
 
 // ---------- verify ----------
 function stripImages(v: unknown): unknown {
-  if (typeof v === "string") return IMAGE_PATH.test(v) ? "<image>" : v;
+  if (typeof v === "string") return IMAGE_PATH.test(v) || /^https:\/\/[^/]+\.public\.blob\.vercel-storage\.com\//.test(v) ? "<image>" : v;
   if (Array.isArray(v)) return v.map(stripImages);
   if (v && typeof v === "object") return Object.fromEntries(Object.entries(v).map(([k, x]) => [k, stripImages(x)]));
   return v;
