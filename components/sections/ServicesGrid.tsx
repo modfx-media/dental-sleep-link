@@ -1,5 +1,7 @@
 "use client";
 
+
+import { cmsT, cmsD, cmsS } from "@/lib/cms/content-client";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
@@ -112,32 +114,27 @@ export default function ServicesGrid() {
                 <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal opacity-75" />
                 <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-teal" />
               </span>
-              Implementation support
-            </span>
+              {cmsT("servicesGrid","t1","Implementation support")}</span>
             <h2 className="mt-5 text-3xl font-bold leading-[1.1] tracking-tight text-navy sm:text-4xl md:text-5xl">
-              Support for adding dental sleep medicine{" "}
+              {cmsT("servicesGrid","t2","Support for adding dental sleep medicine")}{" "}
               <span className="bg-gradient-to-r from-teal-dark to-teal bg-clip-text text-transparent">
-                with your existing team
-              </span>
+                {cmsT("servicesGrid","t3","with your existing team")}</span>
               .
             </h2>
             <p className="mt-4 text-base text-navy/70 sm:mt-5 sm:text-lg">
-              Credentialing assistance, team training, and ongoing billing
-              around care that stays with the practice.
-            </p>
+              {cmsT("servicesGrid","t4","Credentialing assistance, team training, and ongoing billing around care that stays with the practice.")}</p>
           </div>
           <Link
-            href="/what-you-get"
+            href={cmsT("servicesGrid","t5","/what-you-get")}
             className="group inline-flex items-center gap-2 rounded-full border border-teal/40 bg-white px-5 py-2.5 text-sm font-semibold text-teal-dark shadow-sm transition-all hover:border-teal hover:bg-teal hover:text-white hover:shadow-md"
           >
-            Explore everything you get
-            <ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+            {cmsT("servicesGrid","t6","Explore everything you get")}<ArrowUpRight className="h-4 w-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
           </Link>
         </motion.div>
 
         {/* GRID */}
         <div className="mt-10 grid grid-cols-1 gap-5 sm:mt-14 sm:grid-cols-2 sm:gap-6 lg:grid-cols-4">
-          {SERVICES.map((s, i) => {
+          {cmsD("servicesGrid","SERVICES",SERVICES).map((s, i) => {
             const Icon = s.icon;
             return (
               <motion.article
@@ -191,8 +188,7 @@ export default function ServicesGrid() {
                       {s.tag}
                     </span>
                     <span className="text-xs font-bold text-navy/30">
-                      {s.number} / 04
-                    </span>
+                      {s.number} {cmsT("servicesGrid","t7"," / 04")}</span>
                   </div>
 
                   {/* Icon */}
@@ -239,8 +235,7 @@ export default function ServicesGrid() {
                   {/* Footer arrow */}
                   <div className="relative mt-6 flex items-center justify-between border-t border-navy/5 pt-4">
                     <span className="text-[11px] font-semibold uppercase tracking-wider text-navy/50">
-                      Learn more
-                    </span>
+                      {cmsT("servicesGrid","t8","Learn more")}</span>
                     <span className="flex h-8 w-8 items-center justify-center rounded-full bg-teal/10 text-teal-dark transition-all group-hover:bg-teal group-hover:text-white">
                       <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                     </span>

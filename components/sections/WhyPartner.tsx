@@ -1,5 +1,7 @@
 "use client";
 
+
+import { cmsT, cmsD, cmsS } from "@/lib/cms/content-client";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
@@ -114,20 +116,15 @@ export default function WhyPartner() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal opacity-75" />
               <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-teal" />
             </span>
-            How the support is structured
-          </span>
+            {cmsT("whyPartner","t1","How the support is structured")}</span>
           <h2 className="mt-5 text-3xl font-bold leading-[1.1] tracking-tight text-white sm:text-4xl md:text-5xl">
-            Implementation support around{" "}
+            {cmsT("whyPartner","t2","Implementation support around")}{" "}
             <span className="bg-gradient-to-r from-teal to-teal-light bg-clip-text text-transparent">
-              dentist-led care
-            </span>
+              {cmsT("whyPartner","t3","dentist-led care")}</span>
             .
           </h2>
           <p className="mt-5 text-white/70">
-            Dental Sleep Link supports credentialing, medical billing, team
-            training, and workflow implementation. Clinical care, ownership,
-            and your brand stay with your practice.
-          </p>
+            {cmsT("whyPartner","t4","Dental Sleep Link supports credentialing, medical billing, team training, and workflow implementation. Clinical care, ownership, and your brand stay with your practice.")}</p>
         </motion.div>
 
         {/* Timeline + pillars */}
@@ -146,7 +143,7 @@ export default function WhyPartner() {
           </div>
 
           <div className="space-y-24">
-            {PILLARS.map((p, i) => {
+            {cmsD("whyPartner","PILLARS",PILLARS).map((p, i) => {
               const Icon = p.icon;
               const reverse = i % 2 === 1;
               return (
@@ -255,8 +252,7 @@ export default function WhyPartner() {
 
                           {/* Number chip top-right */}
                           <span className="absolute right-6 top-6 rounded-full bg-white/10 px-3 py-1 text-[10px] font-semibold uppercase tracking-[0.25em] text-white backdrop-blur ring-1 ring-white/20">
-                            {p.number} / 03
-                          </span>
+                            {p.number} {cmsT("whyPartner","t5"," / 03")}</span>
 
                           {/* Stat cards bottom */}
                           <div className="absolute bottom-5 left-5 right-5 grid grid-cols-2 gap-3">
@@ -310,11 +306,10 @@ export default function WhyPartner() {
                       </p>
 
                       <Link
-                        href="/the-model"
+                        href={cmsT("whyPartner","t6","/the-model")}
                         className="group mt-6 inline-flex items-center gap-2 rounded-full border border-teal/40 bg-teal/10 px-5 py-2.5 text-sm font-semibold text-teal backdrop-blur transition-all hover:border-teal hover:bg-teal hover:text-white sm:mt-8"
                       >
-                        Learn more
-                        <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
+                        {cmsT("whyPartner","t7","Learn more")}<ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                       </Link>
                     </motion.div>
                   </div>

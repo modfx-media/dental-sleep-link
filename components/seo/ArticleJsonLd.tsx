@@ -10,7 +10,7 @@ export default function ArticleJsonLd({ post }: { post: Post }) {
     mainEntityOfPage: { "@type": "WebPage", "@id": url },
     headline: post.title,
     description: post.excerpt,
-    image: [`${SITE_URL}${post.image}`],
+    image: [/^https?:\/\//.test(post.image) ? post.image : `${SITE_URL}${post.image}`],
     datePublished: post.date,
     dateModified: post.date,
     author: {

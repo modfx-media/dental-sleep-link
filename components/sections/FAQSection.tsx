@@ -1,5 +1,7 @@
 "use client";
 
+
+import { cmsT, cmsD, cmsS } from "@/lib/cms/content-client";
 import * as Accordion from "@radix-ui/react-accordion";
 import { motion } from "framer-motion";
 import { ChevronDown } from "lucide-react";
@@ -76,15 +78,11 @@ export default function FAQSection() {
           className="text-center"
         >
           <p className="text-xs font-semibold uppercase tracking-[0.3em] text-teal-dark">
-            FAQs
-          </p>
+            {cmsT("faq","t1","FAQs")}</p>
           <h2 className="mt-3 text-3xl font-bold text-navy sm:text-4xl">
-            Questions about working together.
-          </h2>
+            {cmsT("faq","t2","Questions about working together.")}</h2>
           <p className="mt-4 text-navy/70">
-            Answers to common questions. Fee details are discussed during a
-            consultation.
-          </p>
+            {cmsT("faq","t3","Answers to common questions. Fee details are discussed during a consultation.")}</p>
         </motion.div>
 
         <motion.div
@@ -100,7 +98,7 @@ export default function FAQSection() {
             defaultValue="how-it-works"
             className="space-y-3"
           >
-            {FAQS.map((f, i) => (
+            {cmsD("faq","FAQS",FAQS).map((f, i) => (
               <motion.div
                 key={f.id}
                 initial={{ opacity: 0, y: 16 }}

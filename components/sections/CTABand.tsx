@@ -1,5 +1,7 @@
 "use client";
 
+
+import { cmsT, cmsD, cmsS } from "@/lib/cms/content-client";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
@@ -32,27 +34,26 @@ export default function CTABand() {
           />
 
           <h2 className="relative text-3xl font-bold text-white sm:text-4xl">
-            {CTA.headline}
+            {cmsS("CTA",CTA).headline}
           </h2>
           <p className="relative mx-auto mt-4 max-w-2xl text-lg font-semibold text-white/90">
-            {CTA.action}
+            {cmsS("CTA",CTA).action}
           </p>
           <div className="relative mt-8 flex flex-wrap items-center justify-center gap-4">
             <Link
-              href={BOOKING_URL}
+              href={cmsS("BOOKING_URL",BOOKING_URL)}
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3 text-sm font-semibold text-navy transition-transform hover:scale-105"
             >
-              {CTA.button}
+              {cmsS("CTA",CTA).button}
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
             <Link
-              href="/how-to-join"
+              href={cmsT("ctaBand","t1","/how-to-join")}
               className="inline-flex items-center gap-2 rounded-full border border-white/40 px-7 py-3 text-sm font-semibold text-white transition-colors hover:border-white hover:bg-white/10"
             >
-              See how to join
-            </Link>
+              {cmsT("ctaBand","t2","See how to join")}</Link>
           </div>
         </motion.div>
       </div>

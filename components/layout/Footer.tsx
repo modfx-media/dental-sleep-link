@@ -1,5 +1,7 @@
 "use client";
 
+
+import { cmsT, cmsD, cmsS } from "@/lib/cms/content-client";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
@@ -33,8 +35,8 @@ const CONTACT = {
 function FooterLogo() {
   return (
     <Image
-      src="/logo.png"
-      alt="Dental Sleep Link"
+      src={cmsT("footer","t1","/logo.png")}
+      alt={cmsT("footer","t2","Dental Sleep Link")}
       width={640}
       height={230}
       className="h-12 w-auto"
@@ -75,24 +77,21 @@ export default function Footer() {
           className="space-y-5"
         >
           <Link
-            href="/"
+            href={cmsT("footer","t3","/")}
             className="inline-flex items-center"
-            aria-label="Dental Sleep Link home"
+            aria-label={cmsT("footer","t4","Dental Sleep Link home")}
           >
             <FooterLogo />
           </Link>
 
           <p className="text-sm leading-relaxed text-white/70">
-            Dental Sleep Link supports credentialing, medical billing, team
-            training, and workflow implementation around dentist-led care.
-            Your practice retains responsibility for clinical care.
-          </p>
+            {cmsT("footer","t5","Dental Sleep Link supports credentialing, medical billing, team training, and workflow implementation around dentist-led care. Your practice retains responsibility for clinical care.")}</p>
 
           <a
-            href={LINKEDIN_COMPANY_URL}
+            href={cmsS("LINKEDIN_COMPANY_URL",LINKEDIN_COMPANY_URL)}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="Dental Sleep Link on LinkedIn"
+            aria-label={cmsT("footer","t6","Dental Sleep Link on LinkedIn")}
             className="inline-flex h-10 w-10 items-center justify-center rounded-full bg-white/10 text-white transition-colors hover:bg-teal"
           >
             <LinkedInIcon className="h-5 w-5" />
@@ -106,12 +105,12 @@ export default function Footer() {
           whileInView="show"
           viewport={{ once: true, margin: "-80px" }}
           transition={{ duration: 0.5, ease: "easeOut", delay: 0.05 }}
-          aria-label="Footer"
+          aria-label={cmsT("footer","t7","Footer")}
           className="space-y-5"
         >
-          <ColumnHeading>Quick Links</ColumnHeading>
+          <ColumnHeading>{cmsT("footer","t8","Quick Links")}</ColumnHeading>
           <ul className="space-y-2.5 text-sm">
-            {QUICK_LINKS.map((item) => (
+            {cmsD("footer","QUICK_LINKS",QUICK_LINKS).map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
@@ -141,7 +140,7 @@ export default function Footer() {
           transition={{ duration: 0.5, ease: "easeOut", delay: 0.1 }}
           className="space-y-5"
         >
-          <ColumnHeading>Contact Us</ColumnHeading>
+          <ColumnHeading>{cmsT("footer","t9","Contact Us")}</ColumnHeading>
           <ul className="space-y-3 text-sm">
             <li>
               <a
@@ -179,19 +178,16 @@ export default function Footer() {
           transition={{ duration: 0.5, ease: "easeOut", delay: 0.15 }}
         >
           <div className="rounded-2xl bg-gradient-to-br from-teal to-teal-dark p-6 shadow-lg shadow-teal/10">
-            <h3 className="text-lg font-semibold text-white">Discuss practice fit</h3>
+            <h3 className="text-lg font-semibold text-white">{cmsT("footer","t10","Discuss practice fit")}</h3>
             <p className="mt-2 text-sm text-white/90">
-              A practice-fit conversation is the first step. Pick a time that
-              works for you.
-            </p>
+              {cmsT("footer","t11","A practice-fit conversation is the first step. Pick a time that works for you.")}</p>
             <Link
-              href={BOOKING_URL}
+              href={cmsS("BOOKING_URL",BOOKING_URL)}
               target="_blank"
               rel="noopener noreferrer"
               className="mt-5 inline-flex w-full items-center justify-center gap-2 rounded-full bg-navy px-4 py-2.5 text-sm font-semibold text-white transition-transform hover:scale-[1.02] hover:bg-navy-mid"
             >
-              Book a call
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              {cmsT("footer","t12","Book a call")}<ArrowRight className="h-4 w-4" aria-hidden="true" />
             </Link>
           </div>
         </motion.div>
@@ -200,27 +196,25 @@ export default function Footer() {
       {/* Bottom bar */}
       <div className="border-t border-white/10">
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-3 px-6 py-5 text-xs text-white/60 sm:flex-row">
-          <p>&copy; {year} Dental Sleep Link. All Rights Reserved.</p>
-          <nav aria-label="Utility" className="flex items-center gap-4">
+          <p>&copy; {year} {cmsT("footer","t13"," Dental Sleep Link. All Rights Reserved.")}</p>
+          <nav aria-label={cmsT("footer","t14","Utility")} className="flex items-center gap-4">
             <Link
-              href="/sitemap"
+              href={cmsT("footer","t15","/sitemap")}
               className="transition-colors hover:text-teal"
             >
-              Sitemap
-            </Link>
+              {cmsT("footer","t16","Sitemap")}</Link>
             <span aria-hidden="true" className="text-white/20">
               ·
             </span>
             <p>
-              Powered by{" "}
+              {cmsT("footer","t17","Powered by")}{" "}
               <a
-                href="https://modfxmedia.com"
+                href={cmsT("footer","t18","https://modfxmedia.com")}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-teal transition-opacity hover:opacity-80"
               >
-                MODFXMedia
-              </a>
+                {cmsT("footer","t19","MODFXMedia")}</a>
             </p>
           </nav>
         </div>

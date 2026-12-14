@@ -1,0 +1,3173 @@
+{
+ "site": {},
+ "scopes": {
+  "hero": {
+   "global": "home",
+   "file": "components/sections/Hero.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Making dental sleep medicine accessible",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t2",
+     "value": "Make sleep dentistry",
+     "kind": "text",
+     "tag": "motion.h1"
+    },
+    {
+     "key": "t3",
+     "value": "a real business.",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t4",
+     "value": "Dental Sleep Link helps general dentists add dental sleep medicine with implementation support, team training, credentialing assistance and ongoing billing. Your practice keeps its own name, brand, and clinical care.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t5",
+     "value": "Making dental sleep medicine accessible to more dentists, and the patients they serve.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t6",
+     "value": "/the-model",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t7",
+     "value": "See how it works",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t8",
+     "value": "Implementation support",
+     "kind": "text",
+     "tag": "div"
+    },
+    {
+     "key": "t9",
+     "value": "Team training",
+     "kind": "text",
+     "tag": "div"
+    },
+    {
+     "key": "t10",
+     "value": "Ongoing medical billing",
+     "kind": "text",
+     "tag": "div"
+    },
+    {
+     "key": "t11",
+     "value": "/images/appliance.png",
+     "kind": "image",
+     "tag": "src"
+    },
+    {
+     "key": "t12",
+     "value": "Dental sleep oral appliance",
+     "kind": "text",
+     "tag": "alt"
+    }
+   ],
+   "data": {
+    "MARQUEE_ITEMS": [
+     "Implementation support",
+     "Team training",
+     "Credentialing assistance",
+     "Ongoing medical billing"
+    ],
+    "SPEC_BADGES": [
+     {
+      "label": "Implementation support",
+      "sub": "Setup and credentialing"
+     },
+     {
+      "label": "Team training",
+      "sub": "In-office at implementation"
+     },
+     {
+      "label": "Ongoing medical billing",
+      "sub": "Plus remote support"
+     }
+    ]
+   }
+  },
+  "servicesGrid": {
+   "global": "home",
+   "file": "components/sections/ServicesGrid.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Implementation support",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t2",
+     "value": "Support for adding dental sleep medicine",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t3",
+     "value": "with your existing team",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t4",
+     "value": "Credentialing assistance, team training, and ongoing billing around care that stays with the practice.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t5",
+     "value": "/what-you-get",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t6",
+     "value": "Explore everything you get",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t7",
+     "value": " / 04",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t8",
+     "value": "Learn more",
+     "kind": "text",
+     "tag": "span"
+    }
+   ],
+   "data": {
+    "SERVICES": [
+     {
+      "number": "01",
+      "tag": "Setup",
+      "title": "Credentialing and medical billing support",
+      "body": "Dental Sleep Link coordinates credentialing with medical payers and handles claims submission, follow-up, and reporting for your sleep program.",
+      "bullets": [
+       "Credentialing coordination",
+       "Claims submission and follow-up",
+       "Reporting"
+      ]
+     },
+     {
+      "number": "02",
+      "tag": "Billing",
+      "title": "Ongoing billing and remote support",
+      "body": "After launch, remote support, medical billing, and credentialing coordination continue, as part of a continuing relationship that helps your practice grow its sleep program.",
+      "bullets": [
+       "Ongoing medical billing",
+       "Remote support",
+       "Credentialing coordination"
+      ]
+     },
+     {
+      "number": "03",
+      "tag": "Training",
+      "title": "Team training and workflow implementation",
+      "body": "Implementation includes in-office team training, with remote training running alongside credentialing and setup. Any additional on-site support is defined in your agreement.",
+      "bullets": [
+       "In-office team training",
+       "Remote training",
+       "Workflow implementation"
+      ]
+     },
+     {
+      "number": "04",
+      "tag": "Support",
+      "title": "Nonclinical support around dentist-led care",
+      "body": "Treating clinicians select, fit, adjust, and oversee appliances. Dental Sleep Link handles the nonclinical work, and your practice keeps its own name and brand.",
+      "bullets": [
+       "Dentist-led clinical care",
+       "Your brand, your practice",
+       "Nonclinical coordination"
+      ]
+     }
+    ]
+   }
+  },
+  "whyPartner": {
+   "global": "home",
+   "file": "components/sections/WhyPartner.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "How the support is structured",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t2",
+     "value": "Implementation support around",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t3",
+     "value": "dentist-led care",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t4",
+     "value": "Dental Sleep Link supports credentialing, medical billing, team training, and workflow implementation. Clinical care, ownership, and your brand stay with your practice.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t5",
+     "value": " / 03",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t6",
+     "value": "/the-model",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t7",
+     "value": "Learn more",
+     "kind": "text",
+     "tag": "Link"
+    }
+   ],
+   "data": {
+    "PILLARS": [
+     {
+      "number": "01",
+      "eyebrow": "Implementation",
+      "title": "Work starts right away, in parallel",
+      "body": "Credentialing, setup, and remote training run at the same time. For a typical new program, hands-on training happens around months three or four, depending on readiness. Credentialing may take approximately six months, varying by payer and practice.",
+      "image": "/images/snoring.jpg",
+      "stats": [
+       {
+        "label": "Hands-on training",
+        "value": "Mo. 3 to 4"
+       },
+       {
+        "label": "Credentialing",
+        "value": "~6 mo"
+       }
+      ]
+     },
+     {
+      "number": "02",
+      "eyebrow": "Billing support",
+      "title": "Medical billing support",
+      "body": "Dental Sleep Link handles claims submission, follow-up, and reporting, and coordinates credentialing with medical payers. Collections vary with payer contracts, coverage, documentation, and patient responsibility.",
+      "image": "/images/chin-strap.jpg",
+      "stats": [
+       {
+        "label": "Billing support",
+        "value": "Ongoing"
+       },
+       {
+        "label": "Payment timing",
+        "value": "Varies"
+       }
+      ]
+     },
+     {
+      "number": "03",
+      "eyebrow": "Your team",
+      "title": "In-office training, then ongoing remote support",
+      "body": "Implementation includes in-office team training for your existing staff. After launch, your team has ongoing remote support. Any additional on-site support is defined in your agreement.",
+      "image": "/images/turnkey-sleep-model.jpg",
+      "stats": [
+       {
+        "label": "Team training",
+        "value": "In-office"
+       },
+       {
+        "label": "After launch",
+        "value": "Remote"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "pricing": {
+   "global": "home",
+   "file": "components/sections/Pricing.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Working together",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t2",
+     "value": "A continuing partnership,",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t3",
+     "value": "not a one-time setup.",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t4",
+     "value": "Dental Sleep Link stays with your practice after launch, helping your team build and grow its sleep program over time. There is an implementation fee and an ongoing service fee. Details are discussed during a consultation.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t5",
+     "value": "Included benefit",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t6",
+     "value": " membership included",
+     "kind": "text",
+     "tag": "h3"
+    },
+    {
+     "key": "t7",
+     "value": "Value",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t8",
+     "value": "Details discussed during a consultation.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t9",
+     "value": "Ongoing support",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t10",
+     "value": "Support that continues as your sleep program grows.",
+     "kind": "text",
+     "tag": "h3"
+    }
+   ],
+   "data": {
+    "FEES": [
+     {
+      "eyebrow": "To get started",
+      "title": "Implementation fee",
+      "note": "Covers credentialing coordination, practice and billing setup, and in-office team training to launch your sleep program."
+     },
+     {
+      "eyebrow": "As you grow",
+      "title": "Ongoing service fee",
+      "note": "Covers the continuing support your practice receives after launch: remote support, medical billing, and credentialing coordination."
+     }
+    ],
+    "ONGOING_SUPPORT": [
+     {
+      "label": "In-office team training at implementation"
+     },
+     {
+      "label": "Ongoing remote support"
+     },
+     {
+      "label": "Credentialing coordination"
+     },
+     {
+      "label": "Medical billing"
+     }
+    ]
+   }
+  },
+  "faq": {
+   "global": "home",
+   "file": "components/sections/FAQSection.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "FAQs",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t2",
+     "value": "Questions about working together.",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t3",
+     "value": "Answers to common questions. Fee details are discussed during a consultation.",
+     "kind": "text",
+     "tag": "p"
+    }
+   ],
+   "data": {
+    "FAQS": [
+     {
+      "q": "How does DSL work with my practice?",
+      "a": "Dental Sleep Link supports credentialing, medical billing, team training, and workflow implementation around dentist-led care. Your dentists keep clinical authority and responsibility for patient care, and Dental Sleep Link handles the nonclinical work that makes a sleep program run."
+     },
+     {
+      "q": "What do I receive?"
+     },
+     {
+      "q": "Do I keep my practice and my brand?"
+     },
+     {
+      "q": "How long does implementation take?"
+     },
+     {
+      "q": "How is the partnership priced?",
+      "a": "There is an implementation fee to launch your sleep program and an ongoing service fee for continuing support. Spencer Study Club membership is included, a $6,200 value. Fee details are discussed during a consultation. Book a call to talk through what fits your practice."
+     },
+     {
+      "q": "How does medical billing work?",
+      "a": "Dental Sleep Link handles claims submission, follow-up, and reporting for your sleep program, and coordinates credentialing with medical payers. Appliance payments go to your practice. Reimbursement varies with payer contracts, coverage, documentation, and patient responsibility."
+     },
+     {
+      "q": "Do I need prior sleep medicine experience?",
+      "a": "No. Dental Sleep Link works with practices that are new to dental sleep medicine and with practices that already provide sleep services. Training, workflow, and timing are planned around where your practice is today."
+     },
+     {
+      "q": "How is practice fit assessed?",
+      "a": "Practice fit looks at team capacity, payer readiness, clinical leadership, and commitment from a dentist and an internal team champion. We talk through fit together on a call before any agreement."
+     }
+    ]
+   }
+  },
+  "about": {
+   "global": "home",
+   "file": "components/sections/About.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "About us",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t2",
+     "value": "Implementation support for",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t3",
+     "value": "dentist-led sleep care",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t4",
+     "value": "Implementation includes in-office team training. After launch, Dental Sleep Link continues with remote support, medical billing, and credentialing coordination. It is a continuing relationship to help practices build and grow their sleep programs, under their own name and brand.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t5",
+     "value": "/images/sleep-apnea.jpg",
+     "kind": "image",
+     "tag": "src"
+    },
+    {
+     "key": "t6",
+     "value": "Patient affected by sleep apnea snoring",
+     "kind": "text",
+     "tag": "alt"
+    },
+    {
+     "key": "t7",
+     "value": "Dentist-led care",
+     "kind": "text",
+     "tag": "motion.div"
+    },
+    {
+     "key": "t8",
+     "value": "Mo. 3 to 4",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t9",
+     "value": "Typical hands-on training",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t10",
+     "value": "What we provide",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t11",
+     "value": "Practice-fit conversation",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t12",
+     "value": "Discuss practice fit",
+     "kind": "text",
+     "tag": "h3"
+    },
+    {
+     "key": "t13",
+     "value": "Book a practice-fit call on our calendar, or send us an inquiry from the contact page. Please do not include patient or medical information.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t14",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t15",
+     "value": "Prefer to write?",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t16",
+     "value": "/contact-us",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t17",
+     "value": "Send an inquiry",
+     "kind": "text",
+     "tag": "Link"
+    }
+   ],
+   "data": {
+    "BULLETS": [
+     "Credentialing and documentation support",
+     "In-office team training during implementation",
+     "Ongoing medical billing and remote support",
+     "Clinical care remains the practice's responsibility"
+    ],
+    "STAT_PILLS": [
+     {
+      "value": "$6,200",
+      "label": "Spencer Study Club value, included"
+     },
+     {
+      "value": "Ongoing",
+      "label": "Billing and remote support"
+     },
+     {
+      "value": "In-office",
+      "label": "Team training at implementation"
+     }
+    ]
+   }
+  },
+  "ctaBand": {
+   "global": "home",
+   "file": "components/sections/CTABand.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "/how-to-join",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t2",
+     "value": "See how to join",
+     "kind": "text",
+     "tag": "Link"
+    }
+   ],
+   "data": {}
+  },
+  "aboutUs": {
+   "global": "aboutUs",
+   "file": "app/about-us/AboutUs.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "About Dental Sleep Link",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t2",
+     "value": "Support for general dentists adding",
+     "kind": "text",
+     "tag": "motion.h1"
+    },
+    {
+     "key": "t3",
+     "value": "dental sleep medicine",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t4",
+     "value": "Dental Sleep Link helps general dentists add dental sleep medicine with implementation support, team training, credentialing assistance, and ongoing billing. Your practice keeps its own brand, its ownership, and its clinical care.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t5",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t6",
+     "value": "/the-model",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t7",
+     "value": "See the model",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t8",
+     "value": "MSO",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t9",
+     "value": "Implementation support",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t10",
+     "value": "Practice support",
+     "kind": "text",
+     "tag": "motion.div"
+    },
+    {
+     "key": "t11",
+     "value": "Dentist-led care",
+     "kind": "text",
+     "tag": "motion.div"
+    },
+    {
+     "key": "t12",
+     "value": "Who we are",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t13",
+     "value": "A services model around dentist-led care.",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t14",
+     "value": "Dental Sleep Link supports credentialing, medical billing, team training, and workflow implementation, while clinical responsibility stays with the practice.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t15",
+     "value": " There is an implementation fee and an ongoing service fee, with details discussed during a consultation. Spencer Study Club membership is included, a $6,200 value. ",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t16",
+     "value": " We plan staffing and protected clinical time with you, so your existing team can carry the work.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t17",
+     "value": "01",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t18",
+     "value": "Our mission",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t19",
+     "value": "Make dental sleep medicine more accessible to general dentists.",
+     "kind": "text",
+     "tag": "h3"
+    },
+    {
+     "key": "t20",
+     "value": "Dental Sleep Link gives general dentists practical support for credentialing, training, and billing, so they can offer dental sleep medicine while the dentist remains responsible for clinical care.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t21",
+     "value": "02",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t22",
+     "value": "Why we exist",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t23",
+     "value": "General dentists need a workable way to add sleep care.",
+     "kind": "text",
+     "tag": "h3"
+    },
+    {
+     "key": "t24",
+     "value": "Many practices do not yet have credentialing, billing workflow, or protected team time in place. Dental Sleep Link supports those nonclinical pieces, so the dentist can focus on patient care.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t25",
+     "value": "Dental Sleep Link coordinates the nonclinical support.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t26",
+     "value": "Treating clinicians remain responsible for care.",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t27",
+     "value": "What we provide",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t28",
+     "value": "The support behind each",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t29",
+     "value": "partner practice",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t30",
+     "value": "What makes us different",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t31",
+     "value": "Services, training, and billing support",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t32",
+     "value": "built around your practice",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t33",
+     "value": "Hands-on implementation, ongoing support after launch, and a practice that stays your own.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t34",
+     "value": " / 05",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t35",
+     "value": "What we stand for",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t36",
+     "value": "Three values guide how a practice is supported.",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t37",
+     "value": "The practice keeps clinical authority and its own brand, and Dental Sleep Link stays with the practice after launch.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t38",
+     "value": "0",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t39",
+     "value": "Founder",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t40",
+     "value": "Meet the founder",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t41",
+     "value": "Dr. Brian Briesemeister began his career in general dentistry with a focus on implants and cosmetic dentistry. After taking a course in dental sleep medicine, he became increasingly interested in helping patients with sleep apnea and built that work into a dedicated practice.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t42",
+     "value": "Since 2021, his sleep practice has doubled its annual revenue each year, expanding to five locations and projecting more than $6 million in revenue in 2026. That experience (building the team, developing clinical workflows, coordinating medical billing, and managing growth) led him to create Dental Sleep Link.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t43",
+     "value": "Through Dental Sleep Link, Brian helps other dentists bring sleep medicine into their practices with practical implementation, team training, and ongoing support. He is a Diplomate of the American Board of Dental Sleep Medicine and founder and clinical director of the Center for Sleep and TMJ.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t44",
+     "value": "Figures above describe Brian's own sleep practice. They are not results achieved by Dental Sleep Link partner practices.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t45",
+     "value": "View Brian's LinkedIn profile",
+     "kind": "text",
+     "tag": "a"
+    },
+    {
+     "key": "t46",
+     "value": "/how-to-join",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t47",
+     "value": "How to join",
+     "kind": "text",
+     "tag": "Link"
+    }
+   ],
+   "data": {
+    "HERO_STATS": [
+     {
+      "value": "$6,200",
+      "label": "Spencer Study Club value"
+     },
+     {
+      "value": "In-office",
+      "label": "Team training at implementation"
+     },
+     {
+      "value": "Ongoing",
+      "label": "Billing and remote support"
+     },
+     {
+      "value": "Mo. 3 to 4",
+      "label": "Typical hands-on training"
+     }
+    ],
+    "PILLARS": [
+     {
+      "title": "Medical billing support",
+      "body": "Claims submission, follow-up, and reporting for your sleep program, continuing after launch."
+     },
+     {
+      "title": "Credentialing assistance",
+      "body": "Credentialing coordination with medical payers, plus documentation support."
+     },
+     {
+      "title": "Workflow implementation",
+      "body": "Practice and billing setup around dentist-led care, built into your existing workflow."
+     },
+     {
+      "title": "Team training",
+      "body": "Remote training from the start and in-office team training during implementation."
+     }
+    ],
+    "DIFFERENTIATORS": [
+     {
+      "number": "01",
+      "title": "Services around your practice",
+      "body": "Dental Sleep Link provides nonclinical support. Your practice keeps its own name, brand, and ownership."
+     },
+     {
+      "number": "02",
+      "title": "Work runs in parallel",
+      "body": "Credentialing, setup, and remote training run at the same time, with hands-on training typically around months three or four."
+     },
+     {
+      "number": "03",
+      "title": "Credentialing and documentation support",
+      "body": "Dental Sleep Link coordinates credentialing with medical payers and supports the documentation behind it."
+     },
+     {
+      "number": "04",
+      "title": "Dentist-led clinical care",
+      "body": "Treating clinicians select, fit, adjust, and oversee appliances. Dental Sleep Link supports the nonclinical work around that care."
+     },
+     {
+      "number": "05",
+      "title": "Ongoing support",
+      "body": "After launch, remote support, medical billing, and credentialing coordination continue, so your practice can keep growing its sleep program."
+     }
+    ],
+    "VALUES": [
+     {
+      "title": "A continuing relationship",
+      "body": "Support does not end at launch. Dental Sleep Link stays with your practice as it builds and grows its sleep program."
+     },
+     {
+      "title": "Patient care stays clinical",
+      "body": "Diagnosis, appliance oversight, and clinically necessary follow-up stay with the treating clinicians."
+     },
+     {
+      "title": "Your practice, your brand",
+      "body": "Practices keep their own name and ownership. There is no requirement to rebrand as Dental Sleep Link."
+     }
+    ],
+    "MARQUEE": [
+     "Credentialing",
+     "Training",
+     "Billing support",
+     "Planning",
+     "Dentist-led care",
+     "Readiness",
+     "Credentialing",
+     "Training",
+     "Billing support",
+     "Planning",
+     "Dentist-led care",
+     "Readiness"
+    ]
+   }
+  },
+  "whatYouGet": {
+   "global": "whatYouGet",
+   "file": "app/what-you-get/WhatYouGet.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Breadcrumb",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t2",
+     "value": "/",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t3",
+     "value": "Home",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t4",
+     "value": "What You Get",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t5",
+     "value": "What you get as a partner",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t6",
+     "value": "Support for adding",
+     "kind": "text",
+     "tag": "motion.h1"
+    },
+    {
+     "key": "t7",
+     "value": "dental sleep medicine",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t8",
+     "value": "Credentialing, setup, in-office team training, medical billing, and ongoing remote support. Clinical care, ownership, and your brand stay with your practice.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t9",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t10",
+     "value": "Explore the 5 pillars",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t11",
+     "value": "/images/what-you-get/hero.jpg",
+     "kind": "image",
+     "tag": "src"
+    },
+    {
+     "key": "t12",
+     "value": "Sleep apnea snoring affecting partner",
+     "kind": "text",
+     "tag": "alt"
+    },
+    {
+     "key": "t13",
+     "value": "Implementation support",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t14",
+     "value": "Around dentist-led care",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t15",
+     "value": "5 pillars",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t16",
+     "value": " / 05",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t17",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t18",
+     "value": "/the-model",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t19",
+     "value": "See the model",
+     "kind": "text",
+     "tag": "Link"
+    }
+   ],
+   "data": {
+    "PILLARS": [
+     {
+      "number": "01",
+      "tag": "Credentialing",
+      "title": "Credentialing and medical billing support",
+      "body": "Dental Sleep Link coordinates credentialing with medical payers so your practice can bill medical insurance for dental sleep medicine. Credentialing may take approximately six months, with timing varying by payer and practice.",
+      "bullets": [
+       "Medical payer credentialing",
+       "Documentation support",
+       "Payer requirements tracked",
+       "Coordination continues after launch"
+      ],
+      "metric": {
+       "value": "~6 mo",
+       "label": "Typical credentialing"
+      },
+      "image": "/images/what-you-get/reimbursements.jpg",
+      "imageAlt": "Dental clinical setting"
+     },
+     {
+      "number": "02",
+      "tag": "Billing",
+      "title": "Claims submission, follow-up, and reporting",
+      "body": "Medical billing continues after launch as part of your ongoing support. Appliance payments go to the practice. Collections vary with payer contracts, coverage, documentation, and patient responsibility.",
+      "bullets": [
+       "Claims submission and follow-up",
+       "Claim status tracking",
+       "Collections reporting",
+       "Payments go to your practice"
+      ],
+      "metric": {
+       "value": "Ongoing",
+       "label": "Medical billing"
+      },
+      "image": "/images/what-you-get/billing.webp",
+      "imageAlt": "Billing support illustration"
+     },
+     {
+      "number": "03",
+      "tag": "Training",
+      "title": "In-office team training and workflow implementation",
+      "body": "Remote training starts alongside credentialing and setup. For a typical new program, hands-on in-office team training happens around months three or four, depending on readiness. Treating clinicians select, fit, adjust, and oversee appliances.",
+      "bullets": [
+       "Remote training from the start",
+       "In-office team training",
+       "Workflow implementation",
+       "Additional on-site support defined in your agreement"
+      ],
+      "metric": {
+       "value": "Mo. 3 to 4",
+       "label": "Typical hands-on training"
+      },
+      "image": "/images/what-you-get/training.jpg",
+      "imageAlt": "Team training session"
+     },
+     {
+      "number": "04",
+      "tag": "Coordination",
+      "title": "Coordination of third-party purchases",
+      "body": "Dental Sleep Link coordinates the nonclinical steps around your sleep program. Software, appliances, lab work, and testing are purchased separately by the practice.",
+      "bullets": [
+       "Software and lab costs are separate",
+       "Appliances and testing are separate",
+       "Vendor coordination",
+       "Details discussed during a consultation"
+      ],
+      "metric": {
+       "value": "Separate",
+       "label": "Third-party purchases"
+      },
+      "image": "/images/what-you-get/turnkey.jpg",
+      "imageAlt": "Supplies coordinated separately from Dental Sleep Link services"
+     },
+     {
+      "number": "05",
+      "tag": "Ongoing",
+      "title": "Ongoing support as your program grows",
+      "body": "After launch, Dental Sleep Link continues with remote support, medical billing, and credentialing coordination. It is a continuing relationship to help your practice build and grow its sleep program. Spencer Study Club membership is included, a $6,200 value.",
+      "bullets": [
+       "Ongoing remote support",
+       "Credentialing coordination and medical billing",
+       "Spencer Study Club membership included",
+       null
+      ],
+      "metric": {
+       "value": "$6,200",
+       "label": "Spencer Study Club value, included"
+      },
+      "image": "/images/what-you-get/scale.webp",
+      "imageAlt": "Ongoing support planning image"
+     }
+    ],
+    "MARQUEE_ITEMS": [
+     "Credentialing",
+     "Team training",
+     "Billing support",
+     "Dentist-led care"
+    ]
+   }
+  },
+  "theModel": {
+   "global": "theModel",
+   "file": "app/the-model/TheModel.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Breadcrumb",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t2",
+     "value": "/",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t3",
+     "value": "Home",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t4",
+     "value": "The Model",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t5",
+     "value": "How the partnership works",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t6",
+     "value": "A structured",
+     "kind": "text",
+     "tag": "motion.h1"
+    },
+    {
+     "key": "t7",
+     "value": "implementation plan",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t8",
+     "value": "Credentialing, setup, and remote training run in parallel from the start, with hands-on training typically around months three or four. Your practice keeps its own brand, its clinical care, and its appliance payments.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t9",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t10",
+     "value": "See the 5 steps",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t11",
+     "value": "/images/the-model/hero-v2.png",
+     "kind": "image",
+     "tag": "src"
+    },
+    {
+     "key": "t12",
+     "value": "Dental sleep model overview",
+     "kind": "text",
+     "tag": "alt"
+    },
+    {
+     "key": "t13",
+     "value": "5 steps",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t14",
+     "value": "In parallel",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t15",
+     "value": "Credentialing, setup, training",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t16",
+     "value": " / 05",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t17",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t18",
+     "value": "Your practice, your brand",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t19",
+     "value": "Ownership, services, and fees",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t20",
+     "value": " There is an implementation fee and an ongoing service fee. Details are discussed during a consultation.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t21",
+     "value": "/what-you-get",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t22",
+     "value": "See what you get",
+     "kind": "text",
+     "tag": "Link"
+    }
+   ],
+   "data": {
+    "STEPS": [
+     {
+      "number": "01",
+      "tag": "Implementation",
+      "title": "Work runs in parallel from the start",
+      "body": "Credentialing, setup, and remote training run at the same time, so work starts right away. For a typical new program, hands-on training happens around months three or four, depending on readiness. Credentialing may take approximately six months, with timing varying by payer and practice. Practices already providing sleep services may follow a different timeline.",
+      "bullets": [
+       "Credentialing, setup, and remote training together",
+       "Hands-on training around months 3 to 4",
+       "Credentialing approximately six months",
+       "Different timeline for existing sleep programs"
+      ],
+      "image": "/images/the-model/step-1-v2.png",
+      "imageAlt": "Implementation planning conversation",
+      "metric": {
+       "value": "Mo. 3 to 4",
+       "label": "Typical hands-on training"
+      }
+     },
+     {
+      "number": "02",
+      "tag": "Capacity",
+      "title": "Build on your existing team",
+      "body": "We look at staffing and protected clinical time together during planning, and name an internal team champion who keeps the sleep program moving day to day.",
+      "bullets": [
+       "Capacity reviewed up front",
+       "Protected clinical time",
+       "Internal team champion",
+       "Staffing plan that fits your practice"
+      ],
+      "image": "/images/the-model/step-2-v3.png",
+      "imageAlt": "Practice team capacity planning",
+      "metric": {
+       "value": "Planned",
+       "label": "Staffing and capacity"
+      }
+     },
+     {
+      "number": "03",
+      "tag": "Billing",
+      "title": "Credentialing and medical billing support",
+      "body": "Dental Sleep Link coordinates credentialing with medical payers and handles claims submission, follow-up, and reporting. Collections vary by payer, coverage, documentation, and patient responsibility.",
+      "bullets": [
+       "Credentialing coordination",
+       "Claims submission and follow-up",
+       "Claim status tracking",
+       "Collections reporting"
+      ],
+      "image": "/images/the-model/step-3-v2.webp",
+      "imageAlt": "Medical billing support",
+      "metric": {
+       "value": "Ongoing",
+       "label": "Medical billing support"
+      }
+     },
+     {
+      "number": "04",
+      "tag": "Clinical",
+      "title": "Clinicians oversee the appliance",
+      "body": "Treating clinicians select, fit, adjust, and oversee appliances. Dental Sleep Link coordinates the nonclinical support around that care, and the practice keeps its own name and brand.",
+      "bullets": [
+       "Dentist selects and fits",
+       "Dentist adjusts and oversees",
+       "Dental Sleep Link coordinates nonclinical support",
+       "Lab cost remains a practice cost"
+      ],
+      "image": "/images/the-model/step-4-v2.jpg",
+      "imageAlt": "Clinician-directed appliance care",
+      "metric": {
+       "value": "Practice",
+       "label": "Clinical responsibility"
+      }
+     },
+     {
+      "number": "05",
+      "tag": "Ongoing",
+      "title": "Ongoing support as your program grows",
+      "body": "Implementation includes in-office team training. After launch, Dental Sleep Link stays with your practice with ongoing remote support, medical billing, and credentialing coordination, so your team can build and grow its sleep program. Any additional on-site support is defined in your agreement.",
+      "bullets": [
+       "In-office team training at implementation",
+       "Ongoing remote support",
+       "Ongoing credentialing coordination",
+       "Ongoing medical billing"
+      ],
+      "image": "/images/the-model/step-5.jpg",
+      "imageAlt": "Ongoing support planning discussion",
+      "metric": {
+       "value": "$6,200",
+       "label": "Spencer Study Club value, included"
+      }
+     }
+    ],
+    "MARQUEE_ITEMS": [
+     "Credential",
+     "Set up",
+     "Train remotely",
+     "Train in office",
+     "Launch and grow"
+    ]
+   }
+  },
+  "partnerCriteria": {
+   "global": "partnerCriteria",
+   "file": "app/partner-criteria/PartnerCriteria.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Breadcrumb",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t2",
+     "value": "/",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t3",
+     "value": "Home",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t4",
+     "value": "Partner Criteria",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t5",
+     "value": "Practice fit",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t6",
+     "value": "Prepared to implement with",
+     "kind": "text",
+     "tag": "motion.h1"
+    },
+    {
+     "key": "t7",
+     "value": "protected capacity",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t8",
+     "value": "Fit is a responsible dentist, an internal champion, protected capacity, and payer readiness. New and experienced sleep programs are both welcome, and your practice keeps its own name and brand.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t9",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t10",
+     "value": "See the 4 criteria",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t11",
+     "value": "/images/partner-criteria/hero-v2.webp",
+     "kind": "image",
+     "tag": "src"
+    },
+    {
+     "key": "t12",
+     "value": "Dental sleep partner fit assessment",
+     "kind": "text",
+     "tag": "alt"
+    },
+    {
+     "key": "t13",
+     "value": "Fit assessed individually",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t14",
+     "value": "Practice fit",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t15",
+     "value": "Fit is assessed practice by practice.",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t16",
+     "value": "Every practice starts in a different place. We talk through your team, your payers, and your goals on a call before any agreement.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t17",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t18",
+     "value": "Who we're looking for",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t19",
+     "value": "What a ready practice brings.",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t20",
+     "value": "These are the things that help implementation go well.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t21",
+     "value": " / 04",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t22",
+     "value": "A good conversation to have",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t23",
+     "value": "When the timing may not be right",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t24",
+     "value": "A sleep program works best when the practice is ready to put time and people behind it.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t25",
+     "value": "/how-to-join",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t26",
+     "value": "See how to join",
+     "kind": "text",
+     "tag": "Link"
+    }
+   ],
+   "data": {
+    "CRITERIA": [
+     {
+      "number": "01",
+      "tag": "Clinical lead",
+      "title": "A responsible dentist leads care",
+      "body": "The treating dentist leads clinical care and stays involved. We work with practices that are new to dental sleep medicine and with practices that already provide sleep services.",
+      "bullets": [
+       "Dentist remains clinically responsible",
+       "New programs welcome",
+       "Experienced programs welcome",
+       "Prior sleep experience not required"
+      ],
+      "image": "/images/partner-criteria/established.webp",
+      "imageAlt": "Dentist leading clinical care"
+     },
+     {
+      "number": "02",
+      "tag": "Team",
+      "title": "An internal team champion",
+      "body": "Implementation needs someone inside the practice who will own scheduling, follow-up, and communication with the clinical lead. Dental Sleep Link trains and supports that person throughout.",
+      "bullets": [
+       "Named internal champion",
+       "Willing to learn the workflow",
+       "Coordinates nonclinical steps",
+       "Does not replace the dentist"
+      ],
+      "image": "/images/partner-criteria/growth-v2.jpg",
+      "imageAlt": "Practice team planning implementation"
+     },
+     {
+      "number": "03",
+      "tag": "Capacity",
+      "title": "Protected capacity",
+      "body": "A sleep program needs time on the schedule. We plan staffing and protected clinical time together so your existing team can carry the work.",
+      "bullets": [
+       "Protected clinical time",
+       "Builds on your existing team",
+       "Staffing planned together",
+       "Implementation work is expected"
+      ],
+      "image": "/images/partner-criteria/clinicians-v2.jpg",
+      "imageAlt": "Protected time on the practice schedule"
+     },
+     {
+      "number": "04",
+      "tag": "Payers",
+      "title": "Payer readiness",
+      "body": "We review your payer mix and entity requirements together, so credentialing can start right away and run alongside setup and remote training.",
+      "bullets": [
+       "Payer mix discussed",
+       "Entity requirements reviewed",
+       "Open payer questions talked through",
+       "Credentialing starts early"
+      ],
+      "image": "/images/partner-criteria/visionary-v2.jpg",
+      "imageAlt": "Practice readiness conversation"
+     }
+    ]
+   }
+  },
+  "howToJoin": {
+   "global": "howToJoin",
+   "file": "app/how-to-join/HowToJoin.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Breadcrumb",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t2",
+     "value": "/",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t3",
+     "value": "Home",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t4",
+     "value": "How to Join",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t5",
+     "value": "Six stages to launch",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t6",
+     "value": "Six stages before a",
+     "kind": "text",
+     "tag": "motion.h1"
+    },
+    {
+     "key": "t7",
+     "value": "phased launch",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t8",
+     "value": "Practice fit, scope, and agreement, then credentialing, setup, and training running in parallel, followed by launch and ongoing support.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t9",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t10",
+     "value": "See the 6 steps",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t11",
+     "value": "/images/how-to-join/hero-v2.png",
+     "kind": "image",
+     "tag": "src"
+    },
+    {
+     "key": "t12",
+     "value": "Modern dental practice ready to onboard",
+     "kind": "text",
+     "tag": "alt"
+    },
+    {
+     "key": "t13",
+     "value": "Work runs in parallel",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t14",
+     "value": " / 06",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t15",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t16",
+     "value": "/partner-criteria",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t17",
+     "value": "See partner criteria",
+     "kind": "text",
+     "tag": "Link"
+    }
+   ],
+   "data": {
+    "STEPS": [
+     {
+      "number": "01",
+      "tag": "Fit",
+      "title": "Practice-fit conversation",
+      "body": "Start with a call about your practice: the dentist, the internal champion, your team, your payers, and your goals for a sleep program.",
+      "bullets": [
+       "Dentist and champion identified",
+       "Capacity discussed",
+       "Payers and goals discussed",
+       "Book a call on our calendar"
+      ],
+      "metric": {
+       "value": "01",
+       "label": "Practice-fit conversation"
+      },
+      "image": "/images/how-to-join/step-1.jpg",
+      "imageAlt": "Practice-fit conversation"
+     },
+     {
+      "number": "02",
+      "tag": "Scope",
+      "title": "Scope and fee review",
+      "body": "Review the scope of support and the fees during a consultation. There is an implementation fee to launch your program and an ongoing service fee for continuing support. Spencer Study Club membership is included, a $6,200 value.",
+      "bullets": [
+       "Implementation fee",
+       "Ongoing service fee",
+       "Spencer Study Club included, a $6,200 value",
+       null
+      ],
+      "metric": {
+       "value": "02",
+       "label": "Scope and fees"
+      },
+      "image": "/images/how-to-join/step-2.jpg",
+      "imageAlt": "Reviewing scope and fees"
+     },
+     {
+      "number": "03",
+      "tag": "Agreement",
+      "title": "Agreement and payer requirements",
+      "body": "Sign the services agreement and confirm entity and payer requirements. Your practice keeps its own name, brand, and ownership. You are not required to rebrand as Dental Sleep Link.",
+      "bullets": [
+       "Services agreement signed",
+       "Entity requirements confirmed",
+       "Payer readiness confirmed",
+       "Your brand stays your own"
+      ],
+      "metric": {
+       "value": "03",
+       "label": "Agreement and requirements"
+      },
+      "image": "/images/how-to-join/step-2.jpg",
+      "imageAlt": "Agreement and payer requirements review"
+     },
+     {
+      "number": "04",
+      "tag": "Setup",
+      "title": "Credentialing and setup",
+      "body": "Credentialing and setup start right away and run at the same time as remote training. Credentialing may take approximately six months, with timing varying by payer and practice.",
+      "bullets": [
+       "Credentialing coordination",
+       "Billing setup",
+       "Runs alongside remote training",
+       "About six months, varies by payer"
+      ],
+      "metric": {
+       "value": "04",
+       "label": "Credentialing and setup"
+      },
+      "image": "/images/how-to-join/step-3.jpg",
+      "imageAlt": "Credentialing and setup work"
+     },
+     {
+      "number": "05",
+      "tag": "Training",
+      "title": "Remote and in-office team training",
+      "body": "Remote training starts alongside credentialing and setup. For a typical new program, hands-on in-office training happens around months three or four, depending on readiness. Practices already providing sleep services may follow a different timeline.",
+      "bullets": [
+       "Remote training from the start",
+       "In-office training around months 3 to 4",
+       "Built around your existing team",
+       "Dentist stays clinically responsible"
+      ],
+      "metric": {
+       "value": "05",
+       "label": "Team training"
+      },
+      "image": "/images/how-to-join/step-3.jpg",
+      "imageAlt": "Team training session"
+     },
+     {
+      "number": "06",
+      "tag": "Launch",
+      "title": "Launch and ongoing support",
+      "body": "Launch follows a readiness review with your team. After launch, Dental Sleep Link continues with remote support, medical billing, and credentialing coordination. Any additional on-site support is defined in your agreement.",
+      "bullets": [
+       "Readiness review first",
+       "Ongoing remote support",
+       "Ongoing medical billing",
+       "Ongoing credentialing coordination"
+      ],
+      "metric": {
+       "value": "06",
+       "label": "Launch and ongoing support"
+      },
+      "image": "/images/how-to-join/step-4.webp",
+      "imageAlt": "Practice launching its sleep program"
+     }
+    ],
+    "MARQUEE_ITEMS": [
+     "Practice fit",
+     "Scope",
+     "Agreement",
+     "Credentialing",
+     "Training",
+     "Readiness"
+    ]
+   }
+  },
+  "contactUs": {
+   "global": "contactUs",
+   "file": "app/contact-us/ContactUs.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Breadcrumb",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t2",
+     "value": "/",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t3",
+     "value": "Home",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t4",
+     "value": "Contact Us",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t5",
+     "value": "We'd love to hear from you",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t6",
+     "value": "Discuss",
+     "kind": "text",
+     "tag": "motion.h1"
+    },
+    {
+     "key": "t7",
+     "value": "practice fit",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t8",
+     "value": " You can also send us an inquiry with the form below. Please do not include patient or medical information.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t9",
+     "value": "Tell us about your practice.",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t10",
+     "value": "Send us a note and the Dental Sleep Link team will follow up. Please do not include patient or medical information.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t11",
+     "value": "https://images.unsplash.com/photo-1573164713714-d95e436ab8d6?auto=format&fit=crop&w=1200&q=80",
+     "kind": "image",
+     "tag": "src"
+    },
+    {
+     "key": "t12",
+     "value": "Partner success team ready to help",
+     "kind": "text",
+     "tag": "alt"
+    },
+    {
+     "key": "t13",
+     "value": "We read every message",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t14",
+     "value": "Your inquiry goes straight to our team.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t15",
+     "value": "We follow up by email to talk through your practice and next steps.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t16",
+     "value": "Before you write",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t17",
+     "value": "Prefer to talk?",
+     "kind": "text",
+     "tag": "li"
+    },
+    {
+     "key": "t18",
+     "value": "Book a practice-fit call",
+     "kind": "text",
+     "tag": "a"
+    },
+    {
+     "key": "t19",
+     "value": "Follow Dental Sleep Link on",
+     "kind": "text",
+     "tag": "li"
+    },
+    {
+     "key": "t20",
+     "value": "LinkedIn",
+     "kind": "text",
+     "tag": "a"
+    },
+    {
+     "key": "t21",
+     "value": "Do not include patient or medical information.",
+     "kind": "text",
+     "tag": "li"
+    },
+    {
+     "key": "t22",
+     "value": "You can also email us at",
+     "kind": "text",
+     "tag": "li"
+    },
+    {
+     "key": "t23",
+     "value": "Reach us directly",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t24",
+     "value": "Talk with Dental Sleep Link.",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t25",
+     "value": "The quickest way to start is to book a practice-fit call. You can also reach us by phone or email.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t26",
+     "value": "Phone",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t27",
+     "value": "Email",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t28",
+     "value": "https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=1600&q=80",
+     "kind": "image",
+     "tag": "src"
+    },
+    {
+     "key": "t29",
+     "value": "City skyline",
+     "kind": "text",
+     "tag": "alt"
+    },
+    {
+     "key": "t30",
+     "value": "Dental Sleep Link",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t31",
+     "value": "Book a call or send an inquiry",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t32",
+     "value": "Not ready to talk yet?",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t33",
+     "value": "Read how the partnership works and what your practice receives.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t34",
+     "value": "/the-model",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t35",
+     "value": "See the model",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t36",
+     "value": "/what-you-get",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t37",
+     "value": "What you get",
+     "kind": "text",
+     "tag": "Link"
+    }
+   ],
+   "data": {
+    "INFO": [
+     {
+      "label": "Book a call",
+      "value": "Schedule a time",
+      "sub": "Practice-fit conversation on Calendly",
+      "external": true
+     },
+     {
+      "label": "LinkedIn",
+      "value": "Dental Sleep Link",
+      "sub": "Company page",
+      "external": true
+     },
+     {
+      "label": "Phone",
+      "sub": "Call Dental Sleep Link"
+     },
+     {
+      "label": "Email",
+      "sub": "Email Dental Sleep Link"
+     }
+    ],
+    "PROMISES": [
+     {
+      "label": "Send an inquiry from this page"
+     },
+     {
+      "label": "No patient information"
+     },
+     {
+      "label": "A real person reads every message"
+     }
+    ]
+   }
+  },
+  "successStories": {
+   "global": "successStories",
+   "file": "app/success-stories/SuccessStories.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Breadcrumb",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t2",
+     "value": "/",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t3",
+     "value": "Home",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t4",
+     "value": "Founding Practice Program",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t5",
+     "value": "Founding practice program",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t6",
+     "value": "What the founding program will",
+     "kind": "text",
+     "tag": "motion.h1"
+    },
+    {
+     "key": "t7",
+     "value": "measure",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t8",
+     "value": "This page introduces the founding practice program. It does not report achieved outcomes. Authentic case studies will wait until source evidence and permission exist.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t9",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t10",
+     "value": "See the outcomes",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t11",
+     "value": "/images/success-stories/hero.jpg",
+     "kind": "image",
+     "tag": "src"
+    },
+    {
+     "key": "t12",
+     "value": "Successful dental sleep partner practice",
+     "kind": "text",
+     "tag": "alt"
+    },
+    {
+     "key": "t13",
+     "value": "Founding cohort",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t14",
+     "value": " / 04",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t15",
+     "value": "What will be measured",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t16",
+     "value": "Planning measures, not testimonials.",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t17",
+     "value": "Unverified partner quotes have been removed. These are the measures participating practices will track. They are not results already achieved.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t18",
+     "value": "/partner-criteria",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t19",
+     "value": "See partner criteria",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t20",
+     "value": "Illustration",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t21",
+     "value": "Collections",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t22",
+     "value": "Not a reported total",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t23",
+     "value": "Not a result",
+     "kind": "text",
+     "tag": "motion.div"
+    },
+    {
+     "key": "t24",
+     "value": "Measures",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t25",
+     "value": "Track",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t26",
+     "value": "Not a success rate",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t27",
+     "value": "Follow-up",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t28",
+     "value": "Measured per patient",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t29",
+     "value": "Not a cohort result",
+     "kind": "text",
+     "tag": "motion.div"
+    }
+   ],
+   "data": {
+    "OUTCOMES": [
+     {
+      "number": "01",
+      "tag": "Training",
+      "title": "Training readiness",
+      "body": "The founding program is an introduction for an initial group of about three to five practices. Case studies are not published because authentic outcomes are not yet available. Practices will track whether the team is trained and whether clinical time is protected.",
+      "bullets": [
+       "Team training completed",
+       "Champion identified",
+       "Protected capacity confirmed",
+       "Not a reported network size"
+      ],
+      "metric": {
+       "value": "3–5",
+       "label": "Initial practices planned"
+      },
+      "visual": "network"
+     },
+     {
+      "number": "02",
+      "tag": "Collections",
+      "title": "Collected revenue, not billed charges",
+      "body": "Participating practices will measure appliance collections: money actually received, not production or billed charges. No collection figure is presented as a result already achieved by a cohort.",
+      "bullets": [
+       "Collected dollars, not production",
+       "Billing support is ongoing",
+       "Lab cost tracked separately",
+       "Results vary by practice"
+      ],
+      "metric": {
+       "value": "Collected",
+       "label": "Revenue measured, not billed"
+      },
+      "visual": "revenue"
+     },
+     {
+      "number": "03",
+      "tag": "Operations",
+      "title": "Staff time and claims status",
+      "body": "Practices will measure staff time and the status of claims. These are operating measures for planning. They are not milestone success rates, and they are not presented as results already hit.",
+      "bullets": [
+       "Staff time recorded",
+       "Claims status reviewed",
+       "Denials and follow-up noted",
+       "Targets are not achievements"
+      ],
+      "metric": {
+       "value": "Track",
+       "label": "Time and claim status"
+      },
+      "visual": "milestones"
+     },
+     {
+      "number": "04",
+      "tag": "Patients",
+      "title": "Patient follow-through",
+      "body": "Follow-through means the patient completes the clinically appropriate path: physician-coordinated evaluation where required, dentist-led appliance care, and later visits. DSL does not own diagnosis or fitting.",
+      "bullets": [
+       "Screening is not a diagnosis",
+       "Clinician selects and fits",
+       "Follow-up stays clinical",
+       "Clinicians own follow-up visits"
+      ],
+      "metric": {
+       "value": "Follow-up",
+       "label": "Measured, not guaranteed"
+      },
+      "visual": "volume"
+     }
+    ],
+    "MEASURES": [
+     {
+      "title": "Training readiness",
+      "body": "Whether the dentist, champion, and team have completed the agreed training before cases are scheduled."
+     },
+     {
+      "title": "Collected revenue",
+      "body": "Appliance dollars actually collected, not production or billed charges."
+     },
+     {
+      "title": "Staff time",
+      "body": "Hours the existing team spends, so capacity can be reassessed instead of assumed."
+     },
+     {
+      "title": "Claims status",
+      "body": "Submitted, pending, paid, or denied. Status is not a promise of faster payment."
+     },
+     {
+      "title": "Patient follow-through",
+      "body": "Whether patients complete evaluation, appliance care, and follow-up that the clinicians determine is needed."
+     }
+    ],
+    "QUICK_STATS": [
+     {
+      "value": 3,
+      "prefix": "",
+      "suffix": "–5",
+      "label": "Practices in the first cohort"
+     },
+     {
+      "value": 6,
+      "prefix": "~",
+      "suffix": " mo",
+      "label": "Approximate planning horizon"
+     },
+     {
+      "value": 6200,
+      "prefix": "$",
+      "suffix": "",
+      "label": "Spencer Study Club value, included"
+     },
+     {
+      "value": 4,
+      "prefix": "",
+      "suffix": "",
+      "label": "Ongoing support areas"
+     }
+    ]
+   }
+  },
+  "sitemapPage": {
+   "global": "sitemapPage",
+   "file": "app/sitemap/SitemapPage.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Breadcrumb",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t2",
+     "value": "/",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t3",
+     "value": "Home",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t4",
+     "value": "Sitemap",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t5",
+     "value": "Every page, one map",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t6",
+     "value": "Find anything on",
+     "kind": "text",
+     "tag": "motion.h1"
+    },
+    {
+     "key": "t7",
+     "value": "Dental Sleep Link",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t8",
+     "value": "A human-friendly map of every page on the Dental Sleep Link site.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t9",
+     "value": " destinations",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t10",
+     "value": " sections",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t11",
+     "value": "/sitemap.xml",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t12",
+     "value": "XML for crawlers",
+     "kind": "text",
+     "tag": "a"
+    },
+    {
+     "key": "t13",
+     "value": "Prefer to talk?",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t14",
+     "value": "Skip the map and reach out directly.",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t15",
+     "value": "/contact-us",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t16",
+     "value": "Apply or ask a question",
+     "kind": "text",
+     "tag": "span"
+    }
+   ],
+   "data": {
+    "GROUPS": [
+     {
+      "eyebrow": "01 / Start here",
+      "title": "Main pages",
+      "links": [
+       {
+        "href": "/",
+        "label": "Home",
+        "description": "Implementation support, team training, credentialing assistance, and ongoing billing around dentist-led care."
+       },
+       {
+        "href": "/about-us",
+        "label": "About Us",
+        "description": "What Dental Sleep Link supports, and the founder, Dr. Brian Briesemeister."
+       },
+       {
+        "href": "/what-you-get",
+        "label": "What You Get",
+        "description": "Credentialing and billing support, in-office team training, ongoing remote support, and the Spencer Study Club benefit."
+       }
+      ]
+     },
+     {
+      "eyebrow": "02 / The program",
+      "title": "How the partnership works",
+      "links": [
+       {
+        "href": "/the-model",
+        "label": "The Model",
+        "description": "How implementation runs: credentialing, setup, and remote training in parallel, hands-on training, then launch and ongoing support."
+       },
+       {
+        "href": "/partner-criteria",
+        "label": "Partner Criteria",
+        "description": "Dentist leadership, an internal champion, and protected time for the sleep program."
+       },
+       {
+        "href": "/how-to-join",
+        "label": "How to Join",
+        "description": "Six stages from a practice-fit conversation through a readiness review and phased launch."
+       }
+      ]
+     },
+     {
+      "eyebrow": "03 / Get in touch",
+      "title": "Connect",
+      "links": [
+       {
+        "href": "/contact-us",
+        "label": "Contact Us",
+        "description": "Book a call or send us an inquiry."
+       },
+       {
+        "href": "/sitemap.xml",
+        "label": "XML sitemap",
+        "description": "Machine-readable sitemap used by search engines and crawlers."
+       },
+       {
+        "href": "/robots.txt",
+        "label": "robots.txt",
+        "description": "Crawler directives that point to the sitemap and govern indexing."
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "blogIndex": {
+   "global": "blogPage",
+   "file": "app/blog/Blog.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Breadcrumb",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t2",
+     "value": "/",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t3",
+     "value": "Home",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t4",
+     "value": "Blog",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t5",
+     "value": "Draft resources",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t6",
+     "value": "Resources for building a",
+     "kind": "text",
+     "tag": "motion.h1"
+    },
+    {
+     "key": "t7",
+     "value": "dental sleep program",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t8",
+     "value": "These drafts are held for authorship and clinical review. Named authors from an earlier version were removed because they were not verified, and they are not relabeled as the founder.",
+     "kind": "text",
+     "tag": "motion.p"
+    },
+    {
+     "key": "t9",
+     "value": "Search articles…",
+     "kind": "text",
+     "tag": "placeholder"
+    },
+    {
+     "key": "t10",
+     "value": "Search articles",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t11",
+     "value": "Clear",
+     "kind": "text",
+     "tag": "button"
+    },
+    {
+     "key": "t12",
+     "value": "01",
+     "kind": "text",
+     "tag": "motion.span"
+    },
+    {
+     "key": "t13",
+     "value": "Featured",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t14",
+     "value": " read",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t15",
+     "value": "Read article",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t16",
+     "value": "No articles match your search. Try a different keyword or category.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t17",
+     "value": " These articles are drafts held for authorship and clinical review.",
+     "kind": "text",
+     "tag": "p"
+    }
+   ],
+   "data": {
+    "CATEGORIES": [
+     "All",
+     "Clinical",
+     "Billing",
+     "Growth",
+     "Industry"
+    ],
+    "TOPICS": [
+     {
+      "label": "Clinical care"
+     },
+     {
+      "label": "Practice growth"
+     },
+     {
+      "label": "Medical billing"
+     }
+    ]
+   }
+  },
+  "postView": {
+   "global": "blogPage",
+   "file": "app/blog/[slug]/PostView.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "Breadcrumb",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t2",
+     "value": "/",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t3",
+     "value": "Home",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t4",
+     "value": "/blog",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t5",
+     "value": "Blog",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t6",
+     "value": "Unpublished draft. Authorship, credentials, and clinical claims are pending review. This is not publication approval.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t7",
+     "value": " read",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t8",
+     "value": "Tags",
+     "kind": "text",
+     "tag": "span"
+    },
+    {
+     "key": "t9",
+     "value": "Written by",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t10",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t11",
+     "value": "/blog",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t12",
+     "value": "Back to all posts",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t13",
+     "value": "In this article",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t14",
+     "value": "Share this post",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t15",
+     "value": "Twitter",
+     "kind": "text",
+     "tag": "label"
+    },
+    {
+     "key": "t16",
+     "value": "LinkedIn",
+     "kind": "text",
+     "tag": "label"
+    },
+    {
+     "key": "t17",
+     "value": "Facebook",
+     "kind": "text",
+     "tag": "label"
+    },
+    {
+     "key": "t18",
+     "value": "Keep reading",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t19",
+     "value": "More from the playbook.",
+     "kind": "text",
+     "tag": "h2"
+    },
+    {
+     "key": "t20",
+     "value": "/blog",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t21",
+     "value": "Browse all posts",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t22",
+     "value": "Read more",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t23",
+     "value": " This draft is not a clinical protocol.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t24",
+     "value": "/the-model",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t25",
+     "value": "See the model",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t26",
+     "value": "Source: ",
+     "kind": "text",
+     "tag": "footer"
+    }
+   ],
+   "data": {}
+  },
+  "header": {
+   "global": "header",
+   "file": "components/layout/Header.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "/",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t2",
+     "value": "Dental Sleep Link home",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t3",
+     "value": "/logo.png",
+     "kind": "image",
+     "tag": "src"
+    },
+    {
+     "key": "t4",
+     "value": "Dental Sleep Link",
+     "kind": "text",
+     "tag": "alt"
+    },
+    {
+     "key": "t5",
+     "value": "Primary",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t6",
+     "value": "Dental Sleep Link on LinkedIn",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t7",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t8",
+     "value": "Mobile",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t9",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t10",
+     "value": "LinkedIn",
+     "kind": "text",
+     "tag": "a"
+    }
+   ],
+   "data": {
+    "NAV_ITEMS": [
+     {
+      "label": "About",
+      "href": "/about-us"
+     },
+     {
+      "label": "What You Get",
+      "href": "/what-you-get"
+     },
+     {
+      "label": "The Model",
+      "href": "/the-model"
+     },
+     {
+      "label": "Partner Criteria",
+      "href": "/partner-criteria"
+     },
+     {
+      "label": "How to Join",
+      "href": "/how-to-join"
+     },
+     {
+      "label": "Contact Us",
+      "href": "/contact-us"
+     }
+    ]
+   }
+  },
+  "footer": {
+   "global": "footer",
+   "file": "components/layout/Footer.tsx",
+   "texts": [
+    {
+     "key": "t1",
+     "value": "/logo.png",
+     "kind": "image",
+     "tag": "src"
+    },
+    {
+     "key": "t2",
+     "value": "Dental Sleep Link",
+     "kind": "text",
+     "tag": "alt"
+    },
+    {
+     "key": "t3",
+     "value": "/",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t4",
+     "value": "Dental Sleep Link home",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t5",
+     "value": "Dental Sleep Link supports credentialing, medical billing, team training, and workflow implementation around dentist-led care. Your practice retains responsibility for clinical care.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t6",
+     "value": "Dental Sleep Link on LinkedIn",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t7",
+     "value": "Footer",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t8",
+     "value": "Quick Links",
+     "kind": "text",
+     "tag": "ColumnHeading"
+    },
+    {
+     "key": "t9",
+     "value": "Contact Us",
+     "kind": "text",
+     "tag": "ColumnHeading"
+    },
+    {
+     "key": "t10",
+     "value": "Discuss practice fit",
+     "kind": "text",
+     "tag": "h3"
+    },
+    {
+     "key": "t11",
+     "value": "A practice-fit conversation is the first step. Pick a time that works for you.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t12",
+     "value": "Book a call",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t13",
+     "value": " Dental Sleep Link. All Rights Reserved.",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t14",
+     "value": "Utility",
+     "kind": "text",
+     "tag": "aria-label"
+    },
+    {
+     "key": "t15",
+     "value": "/sitemap",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t16",
+     "value": "Sitemap",
+     "kind": "text",
+     "tag": "Link"
+    },
+    {
+     "key": "t17",
+     "value": "Powered by",
+     "kind": "text",
+     "tag": "p"
+    },
+    {
+     "key": "t18",
+     "value": "https://modfxmedia.com",
+     "kind": "link",
+     "tag": "href"
+    },
+    {
+     "key": "t19",
+     "value": "MODFXMedia",
+     "kind": "text",
+     "tag": "a"
+    }
+   ],
+   "data": {
+    "QUICK_LINKS": [
+     {
+      "label": "Home",
+      "href": "/"
+     },
+     {
+      "label": "About",
+      "href": "/about-us"
+     },
+     {
+      "label": "What You Get",
+      "href": "/what-you-get"
+     },
+     {
+      "label": "The Model",
+      "href": "/the-model"
+     },
+     {
+      "label": "Partner Criteria",
+      "href": "/partner-criteria"
+     },
+     {
+      "label": "How to Join",
+      "href": "/how-to-join"
+     },
+     {
+      "label": "Contact Us",
+      "href": "/contact-us"
+     },
+     {
+      "label": "Sitemap",
+      "href": "/sitemap"
+     }
+    ]
+   }
+  }
+ }
+}

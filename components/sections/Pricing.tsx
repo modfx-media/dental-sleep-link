@@ -1,5 +1,7 @@
 "use client";
 
+
+import { cmsT, cmsD, cmsS } from "@/lib/cms/content-client";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
@@ -61,20 +63,14 @@ export default function Pricing() {
         >
           <span className="inline-flex items-center gap-2 rounded-full bg-teal/10 px-4 py-1.5 text-[10px] font-semibold uppercase tracking-[0.25em] text-teal ring-1 ring-teal/30">
             <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-            Working together
-          </span>
+            {cmsT("pricing","t1","Working together")}</span>
           <h2 className="mt-5 text-3xl font-bold text-navy sm:text-4xl">
-            A continuing partnership,{" "}
+            {cmsT("pricing","t2","A continuing partnership,")}{" "}
             <span className="bg-gradient-to-r from-teal-dark to-teal bg-clip-text text-transparent">
-              not a one-time setup.
-            </span>
+              {cmsT("pricing","t3","not a one-time setup.")}</span>
           </h2>
           <p className="mt-4 text-base leading-relaxed text-navy/70 sm:text-lg">
-            Dental Sleep Link stays with your practice after launch, helping
-            your team build and grow its sleep program over time. There is an
-            implementation fee and an ongoing service fee. Details are
-            discussed during a consultation.
-          </p>
+            {cmsT("pricing","t4","Dental Sleep Link stays with your practice after launch, helping your team build and grow its sleep program over time. There is an implementation fee and an ongoing service fee. Details are discussed during a consultation.")}</p>
         </motion.div>
 
         <motion.div
@@ -95,29 +91,26 @@ export default function Pricing() {
               </span>
               <div>
                 <p className="text-[11px] font-semibold uppercase tracking-[0.25em] text-teal">
-                  Included benefit
-                </p>
+                  {cmsT("pricing","t5","Included benefit")}</p>
                 <h3 className="mt-2 text-2xl font-bold sm:text-3xl">
-                  {SPENCER_STUDY_CLUB.name} membership included
-                </h3>
+                  {cmsS("SPENCER_STUDY_CLUB",SPENCER_STUDY_CLUB).name} {cmsT("pricing","t6"," membership included")}</h3>
                 <p className="mt-2 text-sm text-white/70 sm:text-base">
-                  {SPENCER_STUDY_CLUB.term}
+                  {cmsS("SPENCER_STUDY_CLUB",SPENCER_STUDY_CLUB).term}
                 </p>
               </div>
             </div>
             <div className="shrink-0 rounded-2xl border border-teal/40 bg-teal/10 px-6 py-4 text-center">
               <p className="text-4xl font-bold text-teal">
-                {SPENCER_STUDY_CLUB.value}
+                {cmsS("SPENCER_STUDY_CLUB",SPENCER_STUDY_CLUB).value}
               </p>
               <p className="mt-1 text-xs font-semibold uppercase tracking-[0.2em] text-white/70">
-                Value
-              </p>
+                {cmsT("pricing","t7","Value")}</p>
             </div>
           </div>
         </motion.div>
 
         <div className="mt-6 grid gap-6 md:grid-cols-2">
-          {FEES.map((t, i) => {
+          {cmsD("pricing","FEES",FEES).map((t, i) => {
             const Icon = t.icon;
             return (
               <motion.div
@@ -141,8 +134,7 @@ export default function Pricing() {
                   {t.note}
                 </p>
                 <p className="mt-4 text-sm font-semibold text-teal-dark">
-                  Details discussed during a consultation.
-                </p>
+                  {cmsT("pricing","t8","Details discussed during a consultation.")}</p>
               </motion.div>
             );
           })}
@@ -156,16 +148,14 @@ export default function Pricing() {
           className="mt-6 rounded-[2rem] border border-navy/10 bg-navy/[0.03] p-8 sm:p-10"
         >
           <p className="text-[11px] font-semibold uppercase tracking-[0.25em] text-teal-dark">
-            Ongoing support
-          </p>
+            {cmsT("pricing","t9","Ongoing support")}</p>
           <h3 className="mt-2 text-2xl font-bold text-navy">
-            Support that continues as your sleep program grows.
-          </h3>
+            {cmsT("pricing","t10","Support that continues as your sleep program grows.")}</h3>
           <p className="mt-3 max-w-3xl text-sm leading-relaxed text-navy/70 sm:text-base">
-            {SUPPORT.implementation} {SUPPORT.ongoing} {SUPPORT.onsite}
+            {cmsS("SUPPORT",SUPPORT).implementation} {cmsS("SUPPORT",SUPPORT).ongoing} {cmsS("SUPPORT",SUPPORT).onsite}
           </p>
           <ul className="mt-6 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
-            {ONGOING_SUPPORT.map(({ icon: Icon, label }) => (
+            {cmsD("pricing","ONGOING_SUPPORT",ONGOING_SUPPORT).map(({ icon: Icon, label }) => (
               <li
                 key={label}
                 className="flex items-center gap-3 rounded-2xl bg-white p-4 text-sm font-semibold text-navy ring-1 ring-navy/10"
@@ -180,7 +170,7 @@ export default function Pricing() {
           <ul className="mt-6 space-y-2 text-sm text-navy/70">
             {[
               "A continuing relationship, not a one-time setup",
-              OWNERSHIP,
+              cmsS("OWNERSHIP",OWNERSHIP),
               "Your practice keeps responsibility for clinical care",
             ].map((b) => (
               <li key={b} className="flex items-start gap-2">
@@ -199,15 +189,15 @@ export default function Pricing() {
           className="mt-10 flex flex-col items-center gap-5 rounded-[2rem] bg-gradient-to-br from-teal to-teal-dark p-8 text-center shadow-xl shadow-teal/20 sm:p-10"
         >
           <h3 className="text-2xl font-bold text-white sm:text-3xl">
-            {CTA.headline} {CTA.action}
+            {cmsS("CTA",CTA).headline} {cmsS("CTA",CTA).action}
           </h3>
           <Link
-            href={BOOKING_URL}
+            href={cmsS("BOOKING_URL",BOOKING_URL)}
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-semibold text-teal-dark shadow-lg transition-transform hover:scale-105"
           >
-            {CTA.button}
+            {cmsS("CTA",CTA).button}
             <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
           </Link>
         </motion.div>

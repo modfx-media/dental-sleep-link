@@ -1,5 +1,7 @@
 "use client";
 
+
+import { cmsT, cmsD, cmsS } from "@/lib/cms/content-client";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
@@ -80,22 +82,15 @@ export default function About() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal opacity-75" />
               <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-teal" />
             </span>
-            About us
-          </span>
+            {cmsT("about","t1","About us")}</span>
           <h2 className="mt-5 text-3xl font-bold leading-[1.1] tracking-tight text-navy sm:text-4xl md:text-5xl">
-            Implementation support for{" "}
+            {cmsT("about","t2","Implementation support for")}{" "}
             <span className="bg-gradient-to-r from-teal-dark to-teal bg-clip-text text-transparent">
-              dentist-led sleep care
-            </span>
+              {cmsT("about","t3","dentist-led sleep care")}</span>
             .
           </h2>
           <p className="mt-5 text-lg text-navy/70">
-            Implementation includes in-office team training. After launch,
-            Dental Sleep Link continues with remote support, medical billing,
-            and credentialing coordination. It is a continuing relationship to
-            help practices build and grow their sleep programs, under their own
-            name and brand.
-          </p>
+            {cmsT("about","t4","Implementation includes in-office team training. After launch, Dental Sleep Link continues with remote support, medical billing, and credentialing coordination. It is a continuing relationship to help practices build and grow their sleep programs, under their own name and brand.")}</p>
         </motion.div>
 
         {/* STAT PILLS */}
@@ -106,7 +101,7 @@ export default function About() {
           transition={{ duration: 0.5, delay: 0.1 }}
           className="mt-10 flex flex-wrap items-center justify-center gap-3"
         >
-          {STAT_PILLS.map((s, i) => {
+          {cmsD("about","STAT_PILLS",STAT_PILLS).map((s, i) => {
             const Icon = s.icon;
             return (
               <motion.div
@@ -153,8 +148,8 @@ export default function About() {
               />
               <div className="relative aspect-[16/10] w-full overflow-hidden rounded-[2rem] bg-navy ring-1 ring-navy/10 shadow-2xl shadow-navy/10">
                 <Image
-                  src="/images/sleep-apnea.jpg"
-                  alt="Patient affected by sleep apnea snoring"
+                  src={cmsT("about","t5","/images/sleep-apnea.jpg")}
+                  alt={cmsT("about","t6","Patient affected by sleep apnea snoring")}
                   fill
                   sizes="(min-width: 1024px) 640px, 90vw"
                   className="object-cover transition-transform duration-700 hover:scale-105"
@@ -173,8 +168,7 @@ export default function About() {
                   className="absolute right-5 top-5 flex items-center gap-2 rounded-full bg-white/10 px-3 py-1.5 text-[11px] font-semibold text-white backdrop-blur ring-1 ring-white/20"
                 >
                   <Sparkles className="h-3.5 w-3.5 text-teal" />
-                  Dentist-led care
-                </motion.div>
+                  {cmsT("about","t7","Dentist-led care")}</motion.div>
 
                 {/* Bottom-left 10+ yrs badge */}
                 <motion.div
@@ -189,11 +183,9 @@ export default function About() {
                   </span>
                   <div>
                     <p className="text-xl font-bold leading-none text-navy">
-                      Mo. 3 to 4
-                    </p>
+                      {cmsT("about","t8","Mo. 3 to 4")}</p>
                     <p className="mt-1 text-[10px] uppercase tracking-wider text-navy/60">
-                      Typical hands-on training
-                    </p>
+                      {cmsT("about","t9","Typical hands-on training")}</p>
                   </div>
                 </motion.div>
 
@@ -215,10 +207,9 @@ export default function About() {
             {/* What we provide */}
             <div className="mt-10">
               <p className="text-xs font-semibold uppercase tracking-[0.3em] text-teal-dark">
-                What we provide
-              </p>
+                {cmsT("about","t10","What we provide")}</p>
               <ul className="mt-5 grid gap-3 sm:grid-cols-2">
-                {BULLETS.map((b, i) => (
+                {cmsD("about","BULLETS",BULLETS).map((b, i) => (
                   <motion.li
                     key={b}
                     initial={{ opacity: 0, x: -16 }}
@@ -279,32 +270,26 @@ export default function About() {
                     <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-teal opacity-75" />
                     <span className="relative inline-flex h-1.5 w-1.5 rounded-full bg-teal" />
                   </span>
-                  Practice-fit conversation
-                </span>
+                  {cmsT("about","t11","Practice-fit conversation")}</span>
                 <h3 className="mt-4 text-2xl font-bold text-white">
-                  Discuss practice fit
-                </h3>
+                  {cmsT("about","t12","Discuss practice fit")}</h3>
                 <p className="mt-2 text-sm text-white/70">
-                  Book a practice-fit call on our calendar, or send us an
-                  inquiry from the contact page. Please do not include patient
-                  or medical information.
-                </p>
+                  {cmsT("about","t13","Book a practice-fit call on our calendar, or send us an inquiry from the contact page. Please do not include patient or medical information.")}</p>
 
                 <Link
-                  href={BOOKING_URL}
+                  href={cmsS("BOOKING_URL",BOOKING_URL)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group relative mt-7 inline-flex w-full items-center justify-center gap-2 overflow-hidden rounded-full bg-gradient-to-r from-teal to-teal-dark px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-teal/30 transition-transform hover:scale-[1.02]"
                 >
                   <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
-                  <span className="relative">Book a call</span>
+                  <span className="relative">{cmsT("about","t14","Book a call")}</span>
                 </Link>
 
                 <p className="mt-4 text-center text-[11px] text-white/50">
-                  Prefer to write?{" "}
-                  <Link href="/contact-us" className="underline hover:text-white">
-                    Send an inquiry
-                  </Link>
+                  {cmsT("about","t15","Prefer to write?")}{" "}
+                  <Link href={cmsT("about","t16","/contact-us")} className="underline hover:text-white">
+                    {cmsT("about","t17","Send an inquiry")}</Link>
                 </p>
               </div>
             </div>

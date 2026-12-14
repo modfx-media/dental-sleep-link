@@ -1,5 +1,7 @@
 "use client";
 
+
+import { cmsT, cmsD, cmsS } from "@/lib/cms/content-client";
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
@@ -101,8 +103,7 @@ export default function Hero() {
               <span className="relative inline-flex h-2 w-2 rounded-full bg-teal" />
             </span>
             <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-            Making dental sleep medicine accessible
-          </motion.span>
+            {cmsT("hero","t1","Making dental sleep medicine accessible")}</motion.span>
 
           <motion.h1
             initial={{ opacity: 0, y: 16 }}
@@ -110,11 +111,10 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.1 }}
             className="mt-5 text-[2.4rem] font-bold leading-[1.05] tracking-tight text-white sm:mt-6 sm:text-5xl md:text-6xl lg:text-7xl"
           >
-            Make sleep dentistry{" "}
+            {cmsT("hero","t2","Make sleep dentistry")}{" "}
             <span className="relative inline-block">
               <span className="bg-gradient-to-r from-teal via-teal-light to-teal bg-clip-text text-transparent">
-                a real business.
-              </span>
+                {cmsT("hero","t3","a real business.")}</span>
               <motion.span
                 aria-hidden="true"
                 initial={{ scaleX: 0 }}
@@ -131,20 +131,14 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.25 }}
             className="mt-5 max-w-xl text-base leading-relaxed text-white/70 sm:mt-7 sm:text-lg"
           >
-            Dental Sleep Link helps general dentists add dental sleep medicine
-            with implementation support, team training, credentialing assistance
-            and ongoing billing. Your practice keeps its own name, brand, and
-            clinical care.
-          </motion.p>
+            {cmsT("hero","t4","Dental Sleep Link helps general dentists add dental sleep medicine with implementation support, team training, credentialing assistance and ongoing billing. Your practice keeps its own name, brand, and clinical care.")}</motion.p>
           <motion.p
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6, delay: 0.3 }}
             className="mt-4 max-w-xl text-sm leading-relaxed text-white/55"
           >
-            Making dental sleep medicine accessible to more dentists, and the
-            patients they serve.
-          </motion.p>
+            {cmsT("hero","t5","Making dental sleep medicine accessible to more dentists, and the patients they serve.")}</motion.p>
 
           <motion.div
             initial={{ opacity: 0, y: 16 }}
@@ -153,22 +147,21 @@ export default function Hero() {
             className="mt-7 flex flex-col gap-3 sm:mt-10 sm:flex-row sm:flex-wrap sm:items-center sm:gap-4"
           >
             <Link
-              href={BOOKING_URL}
+              href={cmsS("BOOKING_URL",BOOKING_URL)}
               target="_blank"
               rel="noopener noreferrer"
               className="group relative inline-flex items-center justify-center gap-2 overflow-hidden rounded-full bg-teal px-6 py-3.5 text-sm font-semibold text-white shadow-lg shadow-teal/30 transition-transform hover:scale-105 sm:px-7"
             >
               <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/20 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
-              <span className="relative">{CTA.button}</span>
+              <span className="relative">{cmsS("CTA",CTA).button}</span>
               <ArrowRight className="relative h-4 w-4 transition-transform group-hover:translate-x-1" />
             </Link>
             <Link
-              href="/the-model"
+              href={cmsT("hero","t6","/the-model")}
               className="group inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur transition-colors hover:border-teal hover:text-teal sm:px-7"
             >
               <span className="flex h-2 w-2 rounded-full bg-teal transition-transform group-hover:scale-150" />
-              See how it works
-            </Link>
+              {cmsT("hero","t7","See how it works")}</Link>
           </motion.div>
 
           {/* Trust strip */}
@@ -180,16 +173,13 @@ export default function Hero() {
           >
             <div className="inline-flex items-center gap-2 rounded-full border border-teal/30 bg-teal/10 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-teal backdrop-blur sm:text-[11px]">
               <ShieldCheck className="h-4 w-4" aria-hidden="true" />
-              Implementation support
-            </div>
+              {cmsT("hero","t8","Implementation support")}</div>
             <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/80 backdrop-blur sm:text-[11px]">
               <Activity className="h-4 w-4 text-teal" aria-hidden="true" />
-              Team training
-            </div>
+              {cmsT("hero","t9","Team training")}</div>
             <div className="inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-2 text-xs font-semibold uppercase tracking-[0.2em] text-white/80 backdrop-blur sm:text-[11px]">
               <Award className="h-4 w-4 text-teal" aria-hidden="true" />
-              Ongoing medical billing
-            </div>
+              {cmsT("hero","t10","Ongoing medical billing")}</div>
           </motion.div>
         </div>
 
@@ -257,8 +247,8 @@ export default function Hero() {
           >
             <div className="relative h-[18rem] w-[18rem] sm:h-[22rem] sm:w-[22rem] lg:h-[26rem] lg:w-[26rem]">
               <Image
-                src="/images/appliance.png"
-                alt="Dental sleep oral appliance"
+                src={cmsT("hero","t11","/images/appliance.png")}
+                alt={cmsT("hero","t12","Dental sleep oral appliance")}
                 fill
                 priority
                 sizes="(min-width: 1024px) 416px, (min-width: 640px) 352px, 288px"
@@ -274,7 +264,7 @@ export default function Hero() {
           />
 
           {/* Floating spec badges */}
-          {SPEC_BADGES.map((b, i) => {
+          {cmsD("hero","SPEC_BADGES",SPEC_BADGES).map((b, i) => {
             const Icon = b.icon;
             const positions = [
               "left-0 top-6 sm:top-12",
@@ -322,7 +312,7 @@ export default function Hero() {
           <div className="animate-marquee flex w-max items-center gap-6 whitespace-nowrap text-xs font-semibold uppercase tracking-[0.2em] text-white/70 sm:gap-10 sm:text-sm sm:tracking-[0.25em]">
             {[...Array(2)].map((_, dup) => (
               <div key={dup} className="flex items-center gap-6 sm:gap-10">
-                {MARQUEE_ITEMS.map((item, i) => (
+                {cmsD("hero","MARQUEE_ITEMS",MARQUEE_ITEMS).map((item, i) => (
                   <span
                     key={`${dup}-${i}`}
                     className="flex items-center gap-6 sm:gap-10"

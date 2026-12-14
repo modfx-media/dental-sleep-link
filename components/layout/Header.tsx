@@ -1,5 +1,7 @@
 "use client";
 
+
+import { cmsT, cmsD, cmsS } from "@/lib/cms/content-client";
 import Link from "next/link";
 import Image from "next/image";
 import { useEffect, useState } from "react";
@@ -80,9 +82,9 @@ export default function Header({ currentPath }: HeaderProps) {
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-3 px-4 sm:gap-4">
           {/* Logo */}
           <Link
-            href="/"
+            href={cmsT("header","t1","/")}
             className="group flex shrink-0 items-center gap-3"
-            aria-label="Dental Sleep Link home"
+            aria-label={cmsT("header","t2","Dental Sleep Link home")}
           >
             <motion.div
               animate={{ scale: scrolled ? 0.85 : 1 }}
@@ -90,8 +92,8 @@ export default function Header({ currentPath }: HeaderProps) {
               className="origin-left"
             >
               <Image
-                src="/logo.png"
-                alt="Dental Sleep Link"
+                src={cmsT("header","t3","/logo.png")}
+                alt={cmsT("header","t4","Dental Sleep Link")}
                 width={640}
                 height={230}
                 priority
@@ -102,11 +104,11 @@ export default function Header({ currentPath }: HeaderProps) {
 
           {/* Desktop nav */}
           <nav
-            aria-label="Primary"
+            aria-label={cmsT("header","t5","Primary")}
             className="hidden min-w-0 items-center xl:flex"
           >
             <ul className="flex items-center">
-              {NAV_ITEMS.map((item, i) => {
+              {cmsD("header","NAV_ITEMS",NAV_ITEMS).map((item, i) => {
                 const active = isActive(item.href);
                 return (
                   <li
@@ -136,7 +138,7 @@ export default function Header({ currentPath }: HeaderProps) {
                         />
                       )}
                     </Link>
-                    {i < NAV_ITEMS.length - 1 && (
+                    {i < cmsD("header","NAV_ITEMS",NAV_ITEMS).length - 1 && (
                       <span
                         aria-hidden="true"
                         className="select-none text-white/20"
@@ -169,22 +171,21 @@ export default function Header({ currentPath }: HeaderProps) {
               <Mail className="h-5 w-5" aria-hidden="true" />
             </a>
             <a
-              href={LINKEDIN_COMPANY_URL}
+              href={cmsS("LINKEDIN_COMPANY_URL",LINKEDIN_COMPANY_URL)}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Dental Sleep Link on LinkedIn"
+              aria-label={cmsT("header","t6","Dental Sleep Link on LinkedIn")}
               className="hidden h-10 w-10 items-center justify-center rounded-full text-white/80 transition-colors hover:bg-white/10 hover:text-teal lg:inline-flex"
             >
               <LinkedInIcon className="h-5 w-5" />
             </a>
             <Link
-              href={BOOKING_URL}
+              href={cmsS("BOOKING_URL",BOOKING_URL)}
               target="_blank"
               rel="noopener noreferrer"
               className="hidden whitespace-nowrap rounded-full bg-teal px-5 py-2.5 text-sm font-semibold text-white shadow-md shadow-teal/20 transition-transform hover:scale-105 hover:bg-teal-dark lg:inline-block"
             >
-              Book a call
-            </Link>
+              {cmsT("header","t7","Book a call")}</Link>
 
             <button
               type="button"
@@ -217,11 +218,11 @@ export default function Header({ currentPath }: HeaderProps) {
             className="fixed inset-0 top-0 z-40 flex h-screen flex-col bg-navy pt-20 xl:hidden"
           >
             <nav
-              aria-label="Mobile"
+              aria-label={cmsT("header","t8","Mobile")}
               className="flex-1 overflow-y-auto px-6 pb-8"
             >
               <ul className="flex flex-col">
-                {NAV_ITEMS.map((item) => {
+                {cmsD("header","NAV_ITEMS",NAV_ITEMS).map((item) => {
                   const active = isActive(item.href);
                   return (
                     <li key={item.href}>
@@ -244,14 +245,13 @@ export default function Header({ currentPath }: HeaderProps) {
               </ul>
 
               <Link
-                href={BOOKING_URL}
+                href={cmsS("BOOKING_URL",BOOKING_URL)}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={closeMobile}
                 className="mt-8 block rounded-full bg-teal px-6 py-3 text-center text-base font-semibold text-white shadow-md shadow-teal/20 transition-transform hover:scale-105 hover:bg-teal-dark"
               >
-                Book a call
-              </Link>
+                {cmsT("header","t9","Book a call")}</Link>
 
               <div className="mt-8 space-y-3 text-sm text-white/80">
                 <a
@@ -269,14 +269,13 @@ export default function Header({ currentPath }: HeaderProps) {
                   {CONTACT.email}
                 </a>
                 <a
-                  href={LINKEDIN_COMPANY_URL}
+                  href={cmsS("LINKEDIN_COMPANY_URL",LINKEDIN_COMPANY_URL)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-3 hover:text-teal"
                 >
                   <LinkedInIcon className="h-4 w-4" />
-                  LinkedIn
-                </a>
+                  {cmsT("header","t10","LinkedIn")}</a>
               </div>
 
             </nav>

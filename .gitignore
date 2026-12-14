@@ -39,3 +39,9 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# CMS credentials (never commit)
+.admin-credentials.txt
+dental-sleep-link-credentials.txt
+*-credentials.txt
+scripts/.cms-run-*
